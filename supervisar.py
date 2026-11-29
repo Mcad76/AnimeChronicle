@@ -1,16 +1,24 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-AnimeChronicle — Supervisor diario.
+AnimeChronicle — Supervisor diario con autorreparación.
 
 Comprueba que las noticias se han actualizado hoy, que TODAS tienen foto real,
-que ninguna imagen es el logotipo de Google News (detección perceptual) y que
-TODOS los enlaces a las páginas de noticias responden correctamente.
+que ninguna imagen es el logotipo de Google News (detección perceptual), que
+TODOS los enlaces a las páginas de noticias responden y que están los archivos
+generados. Si encuentra un problema intenta arreglarlo solo:
 
-Sale con código 1 si algo falla, para que el workflow quede en rojo.
+  * Sin actualización del día -> ejecuta actualizar_noticias.py.
+  * Fotos ausentes o con el logo de Google -> las sustituye por carátulas reales.
+  * JS/páginas/sitemap desincronizados -> los regenera desde el histórico.
+  * index.html / archivo.html / glosario.html borrados -> los restaura desde git.
+
+Escribe datos/supervision.json con lo detectado y lo reparado para MCad Hub.
+Sale con código 1 si, tras reparar, sigue habiendo algún problema.
 """
 
 import json
+import subprocess
 import sys
 import urllib.error
 import urllib.request
@@ -23,6 +31,7 @@ from PIL import Image
 
 BASE = Path(__file__).resolve().parent
 DHASH_LOGO = 0x160f0f573717330b
+ARCHIVOS_BASE = ('index.html', 'archivo.html', 'glosario.html', 'sitemap.xml', 'robots.txt')
 
 
 def dhash(imagen):
@@ -76,6 +85,167 @@ def comprobar_enlaces(noticias):
     return fallos, len(urls)
 
 
+def analizar(comprobar_urls=True):
+    """Devuelve el estado actual: errores, avisos, métricas y datos para reparar."""
+    errores = []
+    avisos = []
+    historico = BASE / 'datos' / 'historico.json'
+    resultado = {
+        'datos': None, 'noticias': [], 'actualizado': '', 'errores': errores,
+        'avisos': avisos, 'sin_imagen': [], 'archivos_faltan': [], 'logos': [],
+        'malas_imagenes': [], 'salidas_incorrectas': False, 'faltan_paginas': [],
+        'faltan_base': [], 'paginas': [], 'fallos_enlaces': [], 'total_enlaces': 0,
+    }
+
+    if not historico.exists():
+        errores.append('no existe datos/historico.json')
+        return resultado
+
+    datos = json.loads(historico.read_text(encoding='utf-8'))
+    noticias = datos.get('noticias', [])
+    actualizado = datos.get('actualizado', '')
+    hoy = datetime.now(timezone.utc).date().isoformat()
+    resultado.update(datos=datos, noticias=noticias, actualizado=actualizado)
+
+    if not actualizado.startswith(hoy):
+        errores.append(f'la última actualización es {actualizado!r}, no de hoy ({hoy})')
+    if len(noticias) < 100:
+        errores.append(f'solo hay {len(noticias)} noticias')
+
+    for n in noticias:
+        img = n.get('image', '')
+        ident = n.get('id', '?')
+        if not img:
+            resultado['sin_imagen'].append(ident)
+            resultado['malas_imagenes'].append(ident)
+            continue
+        ruta = BASE / img if not Path(img).is_absolute() else Path(img)
+        if not ruta.exists():
+            resultado['archivos_faltan'].append(f'{ident}: {img}')
+            resultado['malas_imagenes'].append(ident)
+        elif es_logo(ruta):
+            resultado['logos'].append(f'{ident}: {img}')
+            resultado['malas_imagenes'].append(ident)
+
+    if resultado['sin_imagen']:
+        errores.append(f'{len(resultado["sin_imagen"])} noticias sin imagen')
+    if resultado['archivos_faltan']:
+        errores.append(
+            f'{len(resultado["archivos_faltan"])} archivos de imagen ausentes: '
+            f'{resultado["archivos_faltan"][:3]}')
+    if resultado['logos']:
+        errores.append(
+            f'{len(resultado["logos"])} noticias con el logo de Google News: '
+            f'{resultado["logos"][:3]}')
+
+    js = BASE / 'js' / 'news-data.js'
+    if not js.exists():
+        errores.append('falta js/news-data.js')
+        resultado['salidas_incorrectas'] = True
+    else:
+        texto = js.read_text(encoding='utf-8')
+        if texto.count('  A("') != len(noticias):
+            errores.append('news-data.js no coincide con el histórico')
+            resultado['salidas_incorrectas'] = True
+        if 'const TENDENCIAS' not in texto:
+            errores.append('falta TENDENCIAS en news-data.js')
+            resultado['salidas_incorrectas'] = True
+
+    paginas = list((BASE / 'noticias').glob('*.html'))
+    resultado['paginas'] = paginas
+    if len(paginas) != len(noticias):
+        avisos.append(f'{len(paginas)} páginas estáticas para {len(noticias)} noticias')
+        resultado['salidas_incorrectas'] = True
+    for n in noticias:
+        nombre = gen.slug_para(n) + '.html'
+        if not (BASE / 'noticias' / nombre).exists():
+            resultado['faltan_paginas'].append(nombre)
+            errores.append(f'falta la página local de {n.get("id", "?")}: {nombre}')
+            resultado['salidas_incorrectas'] = True
+            break
+
+    if comprobar_urls:
+        fallos, total = comprobar_enlaces(noticias)
+        resultado['fallos_enlaces'] = fallos
+        resultado['total_enlaces'] = total
+        if fallos:
+            errores.append(
+                f'{len(fallos)} de {total} enlaces fallan: {fallos[:3]}')
+
+    for archivo in ARCHIVOS_BASE:
+        ruta = BASE / archivo
+        if not ruta.exists() or ruta.stat().st_size < 40:
+            errores.append(f'{archivo} ausente o vacío')
+            if archivo not in ('sitemap.xml', 'robots.txt'):
+                resultado['faltan_base'].append(archivo)
+            else:
+                resultado['salidas_incorrectas'] = True
+
+    return resultado
+
+
+def necesita_actualizacion(estado):
+    hoy = datetime.now(timezone.utc).date().isoformat()
+    return (estado['datos'] is None
+            or not estado['actualizado'].startswith(hoy)
+            or len(estado['noticias']) < 100)
+
+
+def ejecutar_actualizacion():
+    """Lanza el generador completo. Devuelve (hecho, error)."""
+    try:
+        proc = subprocess.run(
+            [sys.executable, str(BASE / 'actualizar_noticias.py')],
+            cwd=BASE, text=True, capture_output=True, timeout=25 * 60)
+        salida = ' | '.join(
+            linea.strip() for linea in (proc.stdout + '\n' + proc.stderr).splitlines()
+            if linea.strip())[-400:]
+        if proc.returncode != 0:
+            return None, f'la actualización falló: {salida or "sin salida"}'
+        return 'actualización completa ejecutada', None
+    except Exception as e:
+        return None, f'no se pudo ejecutar la actualización: {str(e)[:200]}'
+
+
+def regenerar_salidas(datos):
+    """Reescribe JS, páginas, sitemap y robots desde el histórico."""
+    if datos is None:
+        return
+    gen.generar_js(datos)
+    gen.generar_paginas(datos)
+    gen.generar_sitemap(datos)
+
+
+def reparar_imagenes(estado):
+    """Sustituye fotos ausentes o con el logo de Google por carátulas reales."""
+    if not estado['malas_imagenes']:
+        return None, None
+    try:
+        cambiadas = gen.sanitizar_imagenes(estado['noticias'])
+        if not cambiadas:
+            return None, 'no se pudieron sustituir las fotos inválidas'
+        gen.guardar_historico(estado['datos'])
+        regenerar_salidas(estado['datos'])
+        return f'{cambiadas} fotos inválidas sustituidas', None
+    except Exception as e:
+        return None, f'error al reparar fotos: {str(e)[:200]}'
+
+
+def restaurar_archivos_base(nombres):
+    """Recupera del commit anterior los archivos estáticos que faltan."""
+    arreglados = []
+    for nombre in nombres:
+        try:
+            proc = subprocess.run(
+                ['git', 'checkout', 'HEAD', '--', nombre],
+                cwd=BASE, text=True, capture_output=True, timeout=60)
+            if proc.returncode == 0 and (BASE / nombre).exists():
+                arreglados.append(nombre)
+        except Exception:
+            pass
+    return arreglados
+
+
 def guardar_informe(informe):
     """Escribe datos/supervision.json para que MCad Hub pueda mostrarlo."""
     ruta = BASE / 'datos' / 'supervision.json'
@@ -85,116 +255,91 @@ def guardar_informe(informe):
 
 
 def main():
-    errores = []
-    avisos = []
+    reparaciones = []
+    fallos_reparacion = []
+    solo_revisar = '--solo-revisar' in sys.argv
 
-    historico = BASE / 'datos' / 'historico.json'
-    if not historico.exists():
-        guardar_informe({
-            'revisado': datetime.now(timezone.utc).isoformat(),
-            'resultado': 'error',
-            'errores': ['no existe datos/historico.json'],
-            'avisos': [],
-        })
-        print('FALLO: no existe datos/historico.json')
-        return 1
+    estado = analizar(comprobar_urls=False)
 
-    datos = json.loads(historico.read_text(encoding='utf-8'))
-    noticias = datos.get('noticias', [])
-    actualizado = datos.get('actualizado', '')
-    hoy = datetime.now(timezone.utc).date().isoformat()
+    if not solo_revisar:
+        if necesita_actualizacion(estado):
+            hecho, error = ejecutar_actualizacion()
+            if hecho:
+                reparaciones.append(hecho)
+            if error:
+                fallos_reparacion.append(error)
+            estado = analizar(comprobar_urls=False)
 
-    if not actualizado.startswith(hoy):
-        errores.append(f'la última actualización es {actualizado!r}, no de hoy ({hoy})')
-    if len(noticias) < 100:
-        errores.append(f'solo hay {len(noticias)} noticias')
+        if estado['malas_imagenes']:
+            hecho, error = reparar_imagenes(estado)
+            if hecho:
+                reparaciones.append(hecho)
+            if error:
+                fallos_reparacion.append(error)
+            estado = analizar(comprobar_urls=False)
 
-    sin_imagen = []
-    archivos_faltan = []
-    logos = []
-    for n in noticias:
-        img = n.get('image', '')
-        ident = n.get('id', '?')
-        if not img:
-            sin_imagen.append(ident)
-            continue
-        ruta = BASE / img if not Path(img).is_absolute() else Path(img)
-        if not ruta.exists():
-            archivos_faltan.append(f'{ident}: {img}')
-        elif es_logo(ruta):
-            logos.append(f'{ident}: {img}')
+        if estado['salidas_incorrectas'] and estado['datos'] is not None:
+            try:
+                regenerar_salidas(estado['datos'])
+                reparaciones.append('js/news-data.js, páginas y sitemap regenerados')
+            except Exception as e:
+                fallos_reparacion.append(f'error al regenerar salidas: {str(e)[:200]}')
+            estado = analizar(comprobar_urls=False)
 
-    if sin_imagen:
-        errores.append(f'{len(sin_imagen)} noticias sin imagen')
-    if archivos_faltan:
-        errores.append(f'{len(archivos_faltan)} archivos de imagen ausentes: {archivos_faltan[:3]}')
-    if logos:
-        errores.append(f'{len(logos)} noticias con el logo de Google News: {logos[:3]}')
+        if estado['faltan_base']:
+            arreglados = restaurar_archivos_base(estado['faltan_base'])
+            if arreglados:
+                reparaciones.append('archivos restaurados: ' + ', '.join(arreglados))
+                estado = analizar(comprobar_urls=False)
 
-    js = BASE / 'js' / 'news-data.js'
-    if not js.exists():
-        errores.append('falta js/news-data.js')
-    else:
-        texto = js.read_text(encoding='utf-8')
-        if texto.count('  A("') != len(noticias):
-            errores.append('news-data.js no coincide con el histórico')
-        if 'const TENDENCIAS' not in texto:
-            errores.append('falta TENDENCIAS en news-data.js')
-
-    paginas = list((BASE / 'noticias').glob('*.html'))
-    if len(paginas) != len(noticias):
-        avisos.append(f'{len(paginas)} páginas estáticas para {len(noticias)} noticias')
-    for n in noticias:
-        nombre = gen.slug_para(n) + '.html'
-        if not (BASE / 'noticias' / nombre).exists():
-            errores.append(f'falta la página local de {n.get("id", "?")}: {nombre}')
-            break
-
-    fallos_enlaces, total_enlaces = comprobar_enlaces(noticias)
-    if fallos_enlaces:
-        errores.append(
-            f'{len(fallos_enlaces)} de {total_enlaces} enlaces fallan: {fallos_enlaces[:3]}')
-
-    for archivo in ('index.html', 'archivo.html', 'glosario.html', 'sitemap.xml', 'robots.txt'):
-        ruta = BASE / archivo
-        if not ruta.exists() or ruta.stat().st_size < 40:
-            errores.append(f'{archivo} ausente o vacío')
-
-    guardar_informe({
+    # Revisión final, ya con las reparaciones aplicadas (incluye los enlaces).
+    estado = analizar(comprobar_urls=True)
+    errores = estado['errores'] + fallos_reparacion
+    informe = {
         'revisado': datetime.now(timezone.utc).isoformat(),
         'resultado': 'error' if errores else 'ok',
+        'reparado': bool(reparaciones) and not errores,
         'portal': 'AnimeChronicle',
-        'actualizado': actualizado,
-        'actualizacion_hoy': actualizado.startswith(hoy),
-        'noticias': len(noticias),
-        'con_imagen': sum(1 for n in noticias if n.get('image')),
-        'sin_imagen': len(sin_imagen),
-        'imagenes_ausentes': len(archivos_faltan),
-        'logos_google': len(logos),
-        'paginas': len(paginas),
+        'actualizado': estado['actualizado'],
+        'actualizacion_hoy': estado['actualizado'].startswith(
+            datetime.now(timezone.utc).date().isoformat()),
+        'noticias': len(estado['noticias']),
+        'con_imagen': sum(1 for n in estado['noticias'] if n.get('image')),
+        'sin_imagen': len(estado['sin_imagen']),
+        'imagenes_ausentes': len(estado['archivos_faltan']),
+        'logos_google': len(estado['logos']),
+        'paginas': len(estado['paginas']),
         'enlaces': {
-            'total': total_enlaces,
-            'fallidos': len(fallos_enlaces),
-            'ejemplos': fallos_enlaces[:5],
+            'total': estado['total_enlaces'],
+            'fallidos': len(estado['fallos_enlaces']),
+            'ejemplos': estado['fallos_enlaces'][:5],
         },
+        'reparaciones': reparaciones,
+        'fallos_reparacion': fallos_reparacion,
         'errores': errores,
-        'avisos': avisos,
-    })
+        'avisos': estado['avisos'],
+    }
+    guardar_informe(informe)
 
     print('=== SUPERVISOR ANIMECHRONICLE ===')
-    print(f'Fecha UTC: {datetime.now(timezone.utc).isoformat()}')
-    print(f'Actualizado: {actualizado}')
-    print(f'Noticias: {len(noticias)}')
-    print(f'Con imagen: {sum(1 for n in noticias if n.get("image"))}')
-    print(f'Páginas estáticas: {len(paginas)}')
-    print(f'Enlaces comprobados: {total_enlaces} ({len(fallos_enlaces)} fallidos)')
-    print(f'Logos de Google News detectados: {len(logos)}')
-    for aviso in avisos:
+    print(f'Fecha UTC: {informe["revisado"]}')
+    print(f'Actualizado: {informe["actualizado"]}')
+    print(f'Noticias: {informe["noticias"]}')
+    print(f'Con imagen: {informe["con_imagen"]}')
+    print(f'Páginas estáticas: {informe["paginas"]}')
+    print(f'Enlaces comprobados: {informe["enlaces"]["total"]} '
+          f'({informe["enlaces"]["fallidos"]} fallidos)')
+    print(f'Logos de Google News detectados: {informe["logos_google"]}')
+    for aviso in informe['avisos']:
         print('AVISO:', aviso)
+    for arreglo in reparaciones:
+        print('REPARADO:', arreglo)
+    for error in fallos_reparacion:
+        print('FALLO AL REPARAR:', error)
     if errores:
         print('RESULTADO: FALLIDO')
-        for e in errores:
-            print('  -', e)
+        for error in errores:
+            print('  -', error)
         return 1
     print('RESULTADO: CORRECTO')
     return 0
