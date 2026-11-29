@@ -1,7 +1,8 @@
 name: Actualizar noticias
 
-# 06:00 y 15:00 en España. GitHub solo entiende UTC, así se programan los cuatro
-# horarios UTC posibles (invierno/verano) y un guardia filtra la hora local.
+# Unas dos actualizaciones al día (mañana y tarde en España). GitHub solo entiende
+# UTC y cron puede retrasarse, así se programan los cuatro horarios UTC posibles
+# (invierno/verano) y un guardia evita repetir si la última actualización es reciente.
 on:
   schedule:
     - cron: '0 4,5,13,14 * * *'
@@ -35,18 +36,48 @@ jobs:
           pip install -r requirements.txt
 
       - name: Descargar noticias y generar archivos
+        id: descargar
+        env:
+          EVENTO: ${{ github.event_name }}
         run: |
-          HORA=$(TZ=Europe/Madrid date +%H)
-          EVENTO="${{ github.event_name }}"
-          if [ "$EVENTO" != "workflow_dispatch" ] && [ "$HORA" != "06" ] && [ "$HORA" != "15" ]; then
-            echo "Son las $HORA en España: no es hora de actualizar, se omite."
+          # Se actualiza si han pasado al menos 5 horas (o si es manual).
+          # Así da igual el retraso de cron y el cambio de horario de verano.
+          DECISION=$(python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          if os.environ['EVENTO'] == 'workflow_dispatch':
+              print('actualizar=true')
+          else:
+              ruta = Path('datos/historico.json')
+              if not ruta.exists():
+                  print('actualizar=true')
+              else:
+                  try:
+                      texto = ruta.read_text(encoding='utf-8')
+                      ultima = datetime.fromisoformat(
+                          json.loads(texto).get('actualizado', '').replace('Z', '+00:00'))
+                      if ultima.tzinfo is None:
+                          ultima = ultima.replace(tzinfo=timezone.utc)
+                      horas = (datetime.now(timezone.utc) - ultima).total_seconds() / 3600
+                  except Exception:
+                      horas = 999
+                  print('actualizar=true' if horas >= 5 else 'actualizar=false')
+          PY
+          )
+          echo "$DECISION"
+          echo "$DECISION" >> "$GITHUB_OUTPUT"
+          if [ "$DECISION" = "actualizar=false" ]; then
+            echo "La última actualización fue reciente; se omite esta ejecución."
             exit 0
           fi
-          echo "Son las $HORA en España: actualizando."
           python actualizar_noticias.py
 
-      # Comprobación diaria: si algo falla, el workflow falla y queda registrado.
+      # Solo se verifica si ha habido descarga: las ejecuciones omitidas (cron
+      # duplicado por horario de verano) no deben marcar el workflow como fallido.
       - name: Verificar que la actualización se ha realizado correctamente
+        if: steps.descargar.outputs.actualizar == 'true'
         run: |
           python3 - <<'PY'
           import json, sys
@@ -108,6 +139,7 @@ jobs:
           PY
 
       - name: Guardar los cambios en el repositorio
+        if: steps.descargar.outputs.actualizar == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
