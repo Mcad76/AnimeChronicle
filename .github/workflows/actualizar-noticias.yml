@@ -40,11 +40,11 @@ jobs:
         env:
           EVENTO: ${{ github.event_name }}
         run: |
-          # Ventanas de actualización en hora de España: 07:00-12:59 y desde las 15:00.
-          # Si el cron llega tarde pero sigue en la franja, se actualiza igual.
+          # Ventanas de actualización en hora de España: desde las 07:00 y desde las 15:00.
+          # Si el cron llega tarde, se actualiza igual en cuanto entre en una franja.
           HORA_LOCAL=$(TZ=Europe/Madrid date +%H)
           OBJETIVO=""
-          if [ "$HORA_LOCAL" -ge 7 ] && [ "$HORA_LOCAL" -lt 13 ]; then
+          if [ "$HORA_LOCAL" -ge 7 ] && [ "$HORA_LOCAL" -lt 15 ]; then
             OBJETIVO=$(TZ=Europe/Madrid date -d "$(TZ=Europe/Madrid date +%F) 07:00" +%s)
           elif [ "$HORA_LOCAL" -ge 15 ]; then
             OBJETIVO=$(TZ=Europe/Madrid date -d "$(TZ=Europe/Madrid date +%F) 15:00" +%s)
