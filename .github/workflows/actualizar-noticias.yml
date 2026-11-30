@@ -1,11 +1,11 @@
 name: Actualizar noticias
 
-# Unas dos actualizaciones al día (mañana y tarde en España). GitHub solo entiende
-# UTC y cron puede retrasarse, así se programan los cuatro horarios UTC posibles
-# (invierno/verano) y un guardia evita repetir si la última actualización es reciente.
+# Actualización a las 07:00 y 15:00 en España. GitHub puede retrasar los cron
+# varias horas, así se lanza cada hora y un guardia con hora local asegura
+# que se haga una sola vez por franja (mañana/tarde) aunque el disparo llegue tarde.
 on:
   schedule:
-    - cron: '0 4,5,13,14 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -40,16 +40,26 @@ jobs:
         env:
           EVENTO: ${{ github.event_name }}
         run: |
-          # Se actualiza si han pasado al menos 5 horas (o si es manual).
-          # Así da igual el retraso de cron y el cambio de horario de verano.
-          DECISION=$(python3 - <<'PY'
+          # Ventanas de actualización en hora de España: 07:00-12:59 y desde las 15:00.
+          # Si el cron llega tarde pero sigue en la franja, se actualiza igual.
+          HORA_LOCAL=$(TZ=Europe/Madrid date +%H)
+          OBJETIVO=""
+          if [ "$HORA_LOCAL" -ge 7 ] && [ "$HORA_LOCAL" -lt 13 ]; then
+            OBJETIVO=$(TZ=Europe/Madrid date -d "$(TZ=Europe/Madrid date +%F) 07:00" +%s)
+          elif [ "$HORA_LOCAL" -ge 15 ]; then
+            OBJETIVO=$(TZ=Europe/Madrid date -d "$(TZ=Europe/Madrid date +%F) 15:00" +%s)
+          fi
+          DECISION=$(OBJETIVO="$OBJETIVO" python3 - <<'PY'
           import json, os
           from datetime import datetime, timezone
           from pathlib import Path
 
           if os.environ['EVENTO'] == 'workflow_dispatch':
               print('actualizar=true')
+          elif not os.environ.get('OBJETIVO'):
+              print('actualizar=false')
           else:
+              objetivo = int(os.environ['OBJETIVO'])
               ruta = Path('datos/historico.json')
               if not ruta.exists():
                   print('actualizar=true')
@@ -60,10 +70,9 @@ jobs:
                           json.loads(texto).get('actualizado', '').replace('Z', '+00:00'))
                       if ultima.tzinfo is None:
                           ultima = ultima.replace(tzinfo=timezone.utc)
-                      horas = (datetime.now(timezone.utc) - ultima).total_seconds() / 3600
+                      print('actualizar=true' if ultima.timestamp() < objetivo else 'actualizar=false')
                   except Exception:
-                      horas = 999
-                  print('actualizar=true' if horas >= 5 else 'actualizar=false')
+                      print('actualizar=true')
           PY
           )
           echo "$DECISION"

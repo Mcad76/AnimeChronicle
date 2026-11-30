@@ -1,11 +1,11 @@
 name: Supervisor de noticias
 
-# Unas dos revisiones al día, después de actualizar. GitHub solo entiende UTC y
-# cron puede retrasarse, así se programan los cuatro horarios UTC posibles y se
-# evita repetir si el último informe es reciente. El supervisor repara lo que detecta.
+# Revisión cada hora (10 min después de la actualización). Si detecta un problema
+# lo repara. GitHub puede retrasar los cron, así se lanza cada hora y se evita
+# repetir solo si el último informe es muy reciente.
 on:
   schedule:
-    - cron: '10 4,5,13,14 * * *'
+    - cron: '10 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -40,8 +40,8 @@ jobs:
         env:
           EVENTO: ${{ github.event_name }}
         run: |
-          # Se revisa si es manual o si han pasado al menos 5 horas desde el
-          # último informe. Así no depende de la hora exacta ni del horario de verano.
+          # Se revisa si es manual o si han pasado al menos 2 horas desde el
+          # último informe, para reparar pronto sin llenar el repo de commits.
           DECISION=$(python3 - <<'PY'
           import json, os
           from datetime import datetime, timezone
@@ -63,7 +63,7 @@ jobs:
                       horas = (datetime.now(timezone.utc) - ultima).total_seconds() / 3600
                   except Exception:
                       horas = 999
-                  print('ejecutar=true' if horas >= 5 else 'ejecutar=false')
+                  print('ejecutar=true' if horas >= 2 else 'ejecutar=false')
           PY
           )
           echo "$DECISION"
