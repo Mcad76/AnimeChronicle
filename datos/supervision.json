@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-01T01:55:11.889576+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-01T19:09:28.008303+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-01T01:53:40.410359+00:00",
+  "actualizado": "2026-12-01T17:04:14.412431+00:00",
   "actualizacion_hoy": true,
   "noticias": 433,
   "con_imagen": 433,
@@ -13,21 +13,11 @@
   "paginas": 433,
   "enlaces": {
     "total": 433,
-    "fallidos": 41,
-    "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/5th-gegege-no-kitar-tv-anime-gets-new-sequel-short-next-fa-n-1528efe17c4.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/6-best-manga-main-characters-from-weekly-shonen-jump-n-2b4be71ddb6.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/7-forgotten-90s-anime-that-deserve-to-make-a-comeback-n-827b1b1e05d.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/a-comprehensive-guide-to-the-anime-shonen-ninja-kaze-no-fu-n-975ae618241.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/a-returner-s-magic-should-be-special-temporada-2-fecha-del-n-73df89bb582.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "41 de 433 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/5th-gegege-no-kitar-tv-anime-gets-new-sequel-short-next-fa-n-1528efe17c4.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/6-best-manga-main-characters-from-weekly-shonen-jump-n-2b4be71ddb6.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/7-forgotten-90s-anime-that-deserve-to-make-a-comeback-n-827b1b1e05d.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
