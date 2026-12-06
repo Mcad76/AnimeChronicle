@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-06T01:41:07.108310+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-06T10:17:09.771726+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-06T01:39:50.276846+00:00",
+  "actualizado": "2026-12-06T08:25:52.302591+00:00",
   "actualizacion_hoy": true,
   "noticias": 432,
   "con_imagen": 432,
@@ -13,21 +13,11 @@
   "paginas": 432,
   "enlaces": {
     "total": 432,
-    "fallidos": 25,
-    "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/12-best-romantic-anime-movies-of-all-time-ranked-n-4e50494cfe2.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/5-best-shonen-anime-to-watch-this-fall-2026-n-01ad32e3bbd.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/as-se-vivi-la-yume-2026-un-evento-m-gico-n-70bab48b14c.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/black-clover-temporada-2-cap-tulo-9-hora-confirmada-de-est-n-7fc288fd2a4.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/blue-box-supera-a-jojo-s-y-black-clover-en-el-ranking-sema-n-3e0db323cb6.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "25 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/12-best-romantic-anime-movies-of-all-time-ranked-n-4e50494cfe2.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-best-shonen-anime-to-watch-this-fall-2026-n-01ad32e3bbd.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/as-se-vivi-la-yume-2026-un-evento-m-gico-n-70bab48b14c.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
