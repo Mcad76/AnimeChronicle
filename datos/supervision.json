@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-07T01:52:50.505688+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-07T11:28:07.165497+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "AnimeChronicle",
   "actualizado": "2026-12-07T01:51:13.954139+00:00",
@@ -13,21 +13,11 @@
   "paginas": 432,
   "enlaces": {
     "total": 432,
-    "fallidos": 11,
-    "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/10-animes-de-romance-hist-rico-que-te-har-n-suspirar-n-ac9825336bd.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/boruto-sets-new-viewership-record-for-2026-on-shonen-jump-n-22302f6f519.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/dead-account-manga-enters-hiatus-due-to-parental-leave-n-34406ef0266.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/fecha-confirmada-la-temporada-2-de-sakamoto-days-anuncia-s-n-6947003e0b2.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/hirayasumi-anime-s-trailer-reveals-gen-hoshino-s-opening-s-n-8497194e59d.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "11 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/10-animes-de-romance-hist-rico-que-te-har-n-suspirar-n-ac9825336bd.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/boruto-sets-new-viewership-record-for-2026-on-shonen-jump-n-22302f6f519.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/dead-account-manga-enters-hiatus-due-to-parental-leave-n-34406ef0266.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
