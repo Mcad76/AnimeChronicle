@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-07T11:28:07.165497+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-08T01:56:14.317009+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-07T01:51:13.954139+00:00",
+  "actualizado": "2026-12-08T01:54:43.223086+00:00",
   "actualizacion_hoy": true,
   "noticias": 432,
   "con_imagen": 432,
@@ -13,11 +13,21 @@
   "paginas": 432,
   "enlaces": {
     "total": 432,
-    "fallidos": 0,
-    "ejemplos": []
+    "fallidos": 18,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-biggest-anime-letdowns-of-2026-n-66c538062db.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/arranca-el-desconex-navide-o-cinex-inicia-diciembre-con-ac-n-55cf8439b16.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/bless-tv-anime-s-2nd-promo-video-reveals-opening-theme-son-n-cca625f1e61.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/c-mo-entrar-al-universo-gundam-sin-haber-visto-anime-de-me-n-98d1833d9ef.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/disfraces-de-anime-en-la-intimidad-la-particular-fantas-a-n-f29bd966611.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "18 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/7-biggest-anime-letdowns-of-2026-n-66c538062db.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/arranca-el-desconex-navide-o-cinex-inicia-diciembre-con-ac-n-55cf8439b16.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/bless-tv-anime-s-2nd-promo-video-reveals-opening-theme-son-n-cca625f1e61.html: HTTP 404']"
+  ],
   "avisos": []
 }
