@@ -1,23 +1,33 @@
 {
-  "revisado": "2026-12-10T18:00:03.646023+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-11T09:11:48.738179+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-10T07:59:57.793149+00:00",
+  "actualizado": "2026-12-11T09:10:41.294496+00:00",
   "actualizacion_hoy": true,
-  "noticias": 431,
-  "con_imagen": 431,
+  "noticias": 432,
+  "con_imagen": 432,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 431,
+  "paginas": 432,
   "enlaces": {
-    "total": 431,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 432,
+    "fallidos": 56,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/10-most-handsome-shojo-anime-male-leads-ranked-n-8457168bd70.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-classic-90s-anime-that-aged-like-milk-n-1e2c72a7175.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/anime-de-invierno-2027-fechas-de-estreno-plataformas-y-gu-n-90124fb50cc.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/anunciado-el-anime-de-houkago-no-idol-ni-wa-himitsu-ga-aru-n-f6b1c4cd848.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/c-mo-la-extra-a-traducci-n-de-gatos-samurai-prepar-el-cami-n-bab3e1f9dfb.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "56 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/10-most-handsome-shojo-anime-male-leads-ranked-n-8457168bd70.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/7-classic-90s-anime-that-aged-like-milk-n-1e2c72a7175.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/anime-de-invierno-2027-fechas-de-estreno-plataformas-y-gu-n-90124fb50cc.html: HTTP 404']"
+  ],
   "avisos": []
 }
