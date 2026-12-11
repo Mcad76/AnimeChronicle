@@ -1,6 +1,193 @@
 {
-  "actualizado": "2026-12-11T09:10:41.294496+00:00",
+  "actualizado": "2026-12-11T17:26:36.619508+00:00",
   "noticias": [
+    {
+      "id": "n-8d520826ed7",
+      "sec": "videojuegos",
+      "genero": "terror",
+      "slot": 0,
+      "titulo": "Yamishibai vuelve con su temporada 18 y un juego gratis en Steam",
+      "entradilla": "Yamishibai vuelve con su temporada 18 y un juego gratis en Steam Anmo Sugoi",
+      "cuerpo": [
+        "Yamishibai vuelve con su temporada 18 y un juego gratis en Steam Anmo Sugoi"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T15:50:56+00:00",
+      "image": "imagenes/portada-seven-deadly-sins.jpg",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPUGctOGtxR0VSNmVDOGtqQ3ZEZERYYTQ3VW5oVXUwdE4xR3ZZeTU4enVQdVloSHNXbThFdFc1NEE5VFUtREdEOGN3RlU4Rkp5U3UyMUdaQmJDQVc1STROa3ZPUDRXbHhVWC11LXJ2ZUNfRWc?oc=5",
+      "medio": "Anmo Sugoi",
+      "viral": 0.5158
+    },
+    {
+      "id": "n-684e02ab528",
+      "sec": "estrenos",
+      "genero": "accion",
+      "slot": 0,
+      "titulo": "Anime de Kagurabachi: una filtración le pone día y hora al estreno",
+      "entradilla": "Anime de Kagurabachi: una filtración le pone día y hora al estreno Cultura Geek",
+      "cuerpo": [
+        "Anime de Kagurabachi: una filtración le pone día y hora al estreno Cultura Geek"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T14:45:00+00:00",
+      "image": "imagenes/portada-jujutsu-kaisen.jpg",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2TXNRMDNOeXpwUzg2cXpNbnR2cVRmTEMtM2UyY2tyZzhrcjVTMVBlWVJzc3hxSi1vRVZyNURhSEJXX0c4QlFSc0VCdHlxZm1VbUg2ajNTSVdHdlRPX0dtMHVJSDcxSEtIRWc?oc=5",
+      "medio": "Cultura Geek",
+      "viral": 0.563
+    },
+    {
+      "id": "n-da19fa5281f",
+      "sec": "series",
+      "genero": "accion",
+      "slot": 0,
+      "titulo": "Fecha confirmada: la heredera de 'Solo Leveling' llega a Crunchyroll con monstruos, cazadores y la mejor acción",
+      "entradilla": "Fecha confirmada: la heredera de 'Solo Leveling' llega a Crunchyroll con monstruos, cazadores y la mejor acción Vandal",
+      "cuerpo": [
+        "Fecha confirmada: la heredera de 'Solo Leveling' llega a Crunchyroll con monstruos, cazadores y la mejor acción Vandal"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T14:00:02+00:00",
+      "image": "imagenes/n-da19fa5281f.jpg",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdXFXU3NBOG5BTkl2UVYzeGxYRUxTd083SldPWmpfbUhhZkJfLXJJOFpKNlBDM1V1RGtvMmhKYlRaRV9lU3pXRmxxSzJ2OFhDWnVuamNaVE9mYU9zcWk2Rm1RZHloRWdEZjNuUkJPZk4ybV9td1hURWtWWlREa1ZXbEtZVHpQd3pNMk1Zc3pYOEJfWFBLOFEzVi1nRTVLeUEtY25tQ1dJVlU2aEpIVFA1NEphbzlsa0lXOHlmRExKdGZZVEJlYk5WRy1QZV9pQkluSkFPME55SmRzUDJCTVFBTm42SEhla0J0bnfSAe8BQVVfeXFMTU55cUJYSlFjc21aRldmODRIandscEhjQ0VvbG5wenliODM4YWxncFNLS3ROMjFCUlU4NWJmUjQwOEhZb2NPcm94UktvMllkaDQ5dGg4U1Vsa1A5UTdzaGxyWS1lUE5BbTgyVlIwQkp4VnRHa0VLYll6cTJMZm5VQUpIWG5NQXNBdHdkXzVLSDZ5NjJBSlFMLXVzaS1zZGFYenN5Rm42N24wcVpzM21uUFV3WUdOc1doZDZnZ2pldGtBa3g0RTdBaFpmeThMWmZDWWRMZlVXQTVMLTVYQUpjTVV3VTRhRTZfTjVMVHVQVlU?oc=5",
+      "medio": "Vandal",
+      "viral": 0.5601
+    },
+    {
+      "id": "n-2d0fcbfa1fc",
+      "sec": "series",
+      "genero": "accion",
+      "slot": 0,
+      "titulo": "Crunchyroll amplia su catálogo para 2027",
+      "entradilla": "Crunchyroll amplia su catálogo para 2027 Ramen Para Dos",
+      "cuerpo": [
+        "Crunchyroll amplia su catálogo para 2027 Ramen Para Dos"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T13:00:43+00:00",
+      "image": "imagenes/n-2d0fcbfa1fc.jpg",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16UjZqaXNlZmZQNVFLRVFKU2hpOHEwemRKOGRwTzVId0Y0QVdTRVdBMTVMTURPREt1cGdweUIzSVJmVTVDVXk0R0k3Y1R2WXowWHZwTllPa3ZUS2VLZnRFT20tam5uM0R6QnRpdDZJRUNINkVv?oc=5",
+      "medio": "Ramen Para Dos",
+      "viral": 0.5562
+    },
+    {
+      "id": "n-6a6dd1626aa",
+      "sec": "series",
+      "genero": "accion",
+      "slot": 0,
+      "titulo": "'Dragon Ball' muestra la próxima transformación de Freezer en el anime y desata el poder del gran villano de Goku",
+      "entradilla": "'Dragon Ball' muestra la próxima transformación de Freezer en el anime y desata el poder del gran villano de Goku Vandal",
+      "cuerpo": [
+        "'Dragon Ball' muestra la próxima transformación de Freezer en el anime y desata el poder del gran villano de Goku Vandal"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T11:00:02+00:00",
+      "image": "imagenes/n-6a6dd1626aa.jpg",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQelJ1bGpZblV5alZHUUFXbno1Vi1ab2ZjS1BHd0h4UmtnZjJUVEsyWHhTVmYxbmdVb2Y2UW9VRVlaUjhfbTZvSlpFd1k3bm9pTHBubmJudXdPOGFjNWZxM0FGN3ZRNmhCR0w5WlhFekdaNmd0TTJLU2ZTeGFuYWswNU9PdTVCaFhzQXAwSXR6b3dVNmItN0dEaWthaEJXaVplSUN1djhybEtSR1ppdVo5ZE1MdS04R2txYUxhVEF5WFJHbGNQaTVvOWY5b1pMR0tWeGVSTVk3bWZTZDBuV2dDRjZ1aTRFTU1QcWQtbzFOTdIB9AFBVV95cUxNajZpNEhfOVNRdHVMYU1vYkQ1T3plMjJLaDQ0NjdFMWpKcDZ0amdQMEMzcWpCbzlmcHR3NDV4aENJOHFmUjBDX0l1eG5aYUJGZEhYRnJSWVA4Uzd0M1ZyX2s1SUlST25ERmhvUk1kQ09hQm45UEFjRkhFYnhBelpwRzdfVE5IWWJPb0lFWGwxZ290bWpDV2FsRWM5RjJEYUcyM3MxRmg0RFNESFNaRXMtTzRKdXpRQm11Z1lPZm5Za1NqRkJFcnA1SHJXQkh4YlpKR2RyOXdsTVBiRkQ1b0NpMV9mdXlid1Q0UmtSVUUtc1Q2M2ZB?oc=5",
+      "medio": "Vandal",
+      "viral": 0.497
+    },
+    {
+      "id": "n-406e01dc10c",
+      "sec": "series",
+      "genero": "isekai",
+      "slot": 0,
+      "titulo": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
+      "entradilla": "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast",
+      "cuerpo": [
+        "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T10:42:09-05:00",
+      "image": "imagenes/n-406e01dc10c.jpg",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
+      "medio": "animenewsnetwork.com",
+      "viral": 0.5153
+    },
+    {
+      "id": "n-b94f795c500",
+      "sec": "videojuegos",
+      "genero": "isekai",
+      "slot": 0,
+      "titulo": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
+      "entradilla": "The staff of the Yamishibai: Japanese Ghost Stories television anime announced on Friday that the anime is receiving an 18th season which will air on the...",
+      "cuerpo": [
+        "The staff of the Yamishibai: Japanese Ghost Stories television anime announced on Friday that the anime is receiving an 18th season which will air on the..."
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T10:08:55-05:00",
+      "image": "imagenes/n-b94f795c500.jpg",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
+      "medio": "animenewsnetwork.com",
+      "viral": 0.5131
+    },
+    {
+      "id": "n-5a2bea40c96",
+      "sec": "peliculas",
+      "genero": "comedia",
+      "slot": 0,
+      "titulo": "Qué ver este fin de semana: 3 animes navideños de la comedia al terror",
+      "entradilla": "Qué ver este fin de semana: 3 animes navideños de la comedia al terror Best Movie España",
+      "cuerpo": [
+        "Qué ver este fin de semana: 3 animes navideños de la comedia al terror Best Movie España"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T10:06:15+00:00",
+      "image": "imagenes/portada-blue-lock.jpg",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ib0ZWRDdlU1ZpNjZQMk5TdFZsUlpjNTFHWW9VMkp3M3dJSHlLT213Vm80UEcweGh2b1RqWjBGeDhUOTR2SUkwNEQ5OFctRDdxY1BYNWhqUC1iNkJZMVZtdHdDek03Skh2OUgzeUg3c3FmSTR6OU1N?oc=5",
+      "medio": "Best Movie España",
+      "viral": 0.4935
+    },
+    {
+      "id": "n-aa895a934ef",
+      "sec": "manga",
+      "genero": "terror",
+      "slot": 0,
+      "titulo": "Junji Ito, maestro del manga de terror, habla en España de su respeto por los mangakas que lo precedieron: reportaje de la entrevista en directo de la 32.ª edición de Manga Barcelona |…",
+      "entradilla": "Junji Ito, maestro del manga de terror, habla en España de su respeto por los mangakas que lo precedieron: reportaje de la entrevista en directo de la 32.ª edición de Manga Barcelona | Noticias de Anime | ANIME FREAKS ABEMA TIMES",
+      "cuerpo": [
+        "Junji Ito, maestro del manga de terror, habla en España de su respeto por los mangakas que lo precedieron: reportaje de la entrevista en directo de la 32.ª edición de Manga Barcelona | Noticias de Anime | ANIME FREAKS ABEMA TIMES"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T09:40:00+00:00",
+      "image": "imagenes/portada-fairy-tail.jpg",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yVklqeC1EX3VVdmtMaWlxbEEzSDZIMTMyR0h5TW8wbzkxWGlnZk03THB6REZvOUR2amM3bnJqRk52T0lEQ3dMRHNPU1hpdk5WQTh2MXExUTQ?oc=5",
+      "medio": "ABEMA TIMES",
+      "viral": 0.4918
+    },
+    {
+      "id": "n-d5a7ddbf3f1",
+      "sec": "series",
+      "genero": "comedia",
+      "slot": 0,
+      "titulo": "Black Night Parade tendrá anime en 2027: primer tráiler de la comedia navideña de Hikaru Nakamura | #Anime #BlackNightParade #Anime2027",
+      "entradilla": "Black Night Parade tendrá anime en 2027: primer tráiler de la comedia navideña de Hikaru Nakamura | #Anime #BlackNightParade #Anime2027 MultiAnime.com.mx",
+      "cuerpo": [
+        "Black Night Parade tendrá anime en 2027: primer tráiler de la comedia navideña de Hikaru Nakamura | #Anime #BlackNightParade #Anime2027 MultiAnime.com.mx"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T09:27:25+00:00",
+      "image": "imagenes/portada-steins-gate.jpg",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUzNlanYtZGVxd050OFhmOU5zSGhoUm1PUXctSThDZVdaTVIzb3hsQmYzUUFOU0I2dkpQTHFnMU5xWThtVFk2WUJmNnFBYnA5NW4zeEFtZUxpZ0ljdlFEWnI2YTJtYlhJT0ttdkdxNHZhQVJybmpucy1DTjdVMzZXU3FhR1VmU1ZMSWVXYl9sSmc1MlBzaUE?oc=5",
+      "medio": "MultiAnime.com.mx",
+      "viral": 0.491
+    },
+    {
+      "id": "n-2d18eaabd90",
+      "sec": "manga",
+      "genero": "fantasia",
+      "slot": 0,
+      "titulo": "Los capitanes contra Lucifero: fecha de estreno, hora y link para ver el Episodio 11 de “Black Clover” - Temporada 2",
+      "entradilla": "El anime de Crunchyroll se acerca a su gran final, mientras la alianza de los capitanes enfrenta su prueba más dura. Aquí tienes todo lo que debes saber para disfrutar de este capítulo.",
+      "cuerpo": [
+        "El anime de Crunchyroll se acerca a su gran final, mientras la alianza de los capitanes enfrenta su prueba más dura. Aquí tienes todo lo que debes saber para disfrutar de este capítulo."
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T09:02:00+00:00",
+      "image": "imagenes/n-2d18eaabd90.jpg",
+      "link": "https://elcomercio.pe/mag/fama/que-ver/black-clover-temporada-2-episodio-11-fecha-hora-y-link-para-ver-el-anime-de-crunchyroll-nnda-nnlt-noticia/",
+      "medio": "El Comercio",
+      "viral": 0.6436
+    },
     {
       "id": "n-fab0c6bd2ed",
       "sec": "series",
@@ -16,7 +203,7 @@
       "image": "imagenes/n-fab0c6bd2ed.jpg",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSjRCQ1MwS3B3QTFOQTk1VTVZRm5GZEU4cXgwenpCUzVqME5iMzNGb1l1RUZHSEtmX2ZrOGdpTW1mWVRSeWVRbmVhcGlsczh2N1lKbzlhdWc5WWRLSWxHUGxNbHZKRW9tajMtLVZOcVhGRFJqbXhTclZHQ1RYQ0lpSWx5QVV2cmVPcklsc3o0WEhUTTZuN3JrYWptTGJjaEE?oc=5",
       "medio": "Kotaku en Español",
-      "viral": 0.5728
+      "viral": 0.5406
     },
     {
       "id": "n-6ae51e0a103",
@@ -33,7 +220,24 @@
       "image": "imagenes/portada-black-clover.jpg",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEtpa2RSSkZjVXFrRXdhQ0lrVVN2VVQxTDJPRU9Za0Q2M191QlZBMDhKXzRtWXlfSkRZRzNPajVkSXZXcE9DRnpjcktaNHpMOWhlUnF2S2hldGRyTXYxNklZQnpGdDhiMXVrZC1EUFRiVGl2ai1yZUFXTEE0QTV1NFNjR3ZPX05kZW1BMy0xZW54N2dweEl1MnZjWVA1MC1SWXRhaGhyNA?oc=5",
       "medio": "MultiAnime.com.mx",
-      "viral": 0.5199
+      "viral": 0.4878
+    },
+    {
+      "id": "n-babd8e24be6",
+      "sec": "series",
+      "genero": "terror",
+      "slot": 0,
+      "titulo": "'Arcanadea' Announces Supporting Cast, Staff, Theme Songs",
+      "entradilla": "The official website for a television anime adaptation of Arcanadea model series announced supporting cast and theme songs on Friday. The anime series will premiere on January 10 at 1.30 a.m. on TV Asahi's NUMAnimation programming block, followed by…",
+      "cuerpo": [
+        "The official website for a television anime adaptation of Arcanadea model series announced supporting cast and theme songs on Friday. The anime series will premiere on January 10 at 1.30 a.m. on TV Asahi's NUMAnimation programming block, followed by…"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T08:34:00-08:00",
+      "image": "imagenes/n-babd8e24be6.jpg",
+      "link": "https://myanimelist.net/news/75044831?_location=rss",
+      "medio": "myanimelist.net",
+      "viral": 0.5186
     },
     {
       "id": "n-fb5d3064f45",
@@ -50,7 +254,7 @@
       "image": "imagenes/portada-re-zero.jpg",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vN2plUVczSTN6cmduY1p2Wl9MWDdWa0luSXE4eDJ0b0tRY3BnQ2szcWxpZ1c2OEZOd2dJNzFUejRhaTVEVkpXYTE1Um1IRkNtX0U2cHpkc3JzcmpkdlBFd0doS0dpZFgwZnA1UF8xQXpmbXN0QW1ZaExpX0ZNS0k?oc=5",
       "medio": "Universo Nintendo",
-      "viral": 0.5182
+      "viral": 0.4861
     },
     {
       "id": "n-cb2d7cea722",
@@ -67,7 +271,58 @@
       "image": "imagenes/portada-chainsaw-man.jpg",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EWkp3Y3VYSFVrdDJNRWFodVR0WndWV1ktWEtpc2RaTEFlYWlzbVY1WVpJS0lCQmI1SDFsUjU0Mi1OSnBvNFJJVkFadkdDZXBUNXhJNDZPa1VreUplcmhObzRET1dxS3NDU0lOV3NuTXd4YlBqT3BaeHU2VEkxcEE?oc=5",
       "medio": "Kudasai",
-      "viral": 0.5155
+      "viral": 0.4833
+    },
+    {
+      "id": "n-f9afa854568",
+      "sec": "series",
+      "genero": "isekai",
+      "slot": 0,
+      "titulo": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
+      "entradilla": "Leo Ieiri, RIM perform opening, ending songs",
+      "cuerpo": [
+        "Leo Ieiri, RIM perform opening, ending songs"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T06:00:00-05:00",
+      "image": "imagenes/n-f9afa854568.jpg",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
+      "medio": "animenewsnetwork.com",
+      "viral": 0.497
+    },
+    {
+      "id": "n-8845f152b78",
+      "sec": "series",
+      "genero": "shonen",
+      "slot": 0,
+      "titulo": "Next-Gen Shonen Hit Ultimate Exorcist Kiyoshi Is Getting An Anime",
+      "entradilla": "Ultimate Exorcist Kiyoshi made a huge announcement on December 10, 2026, which confirmed that the series will be getting an anime adaptation. The full details for the anime will be revealed on ...",
+      "cuerpo": [
+        "Ultimate Exorcist Kiyoshi made a huge announcement on December 10, 2026, which confirmed that the series will be getting an anime adaptation. The full details for the anime will be revealed on ..."
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T05:15:00+00:00",
+      "image": "imagenes/n-8845f152b78.jpg",
+      "link": "https://gamerant.com/ultimate-exorcist-kiyoshi-anime-adaptation-announced/",
+      "medio": "Game Rant",
+      "viral": 0.4746
+    },
+    {
+      "id": "n-9df16c02e9b",
+      "sec": "series",
+      "genero": "mecha",
+      "slot": 0,
+      "titulo": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
+      "entradilla": "Norl Fanya, Estel, Shisuha Alvy perform ending theme",
+      "cuerpo": [
+        "Norl Fanya, Estel, Shisuha Alvy perform ending theme"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T05:07:34-05:00",
+      "image": "imagenes/n-9df16c02e9b.jpg",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
+      "medio": "animenewsnetwork.com",
+      "viral": 0.4936
     },
     {
       "id": "n-a85b39a8e50",
@@ -84,7 +339,7 @@
       "image": "imagenes/n-a85b39a8e50.jpg",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV3VoM2tIcWhybFd6N3pZMmw5MGttUUlEXzFNSmQwM1FPclM1LUhQckNjc0h1U05FdUdsOGhCZk9YYzdFWHRGdF84LTVLQkU3MGJnRjRTV0pLSzhVbWNuNlVBd1piMjM4MGwxUnhtdV81ajJqMXpndFloVGl1bGZQNHM1MFpTRldfSXhBWVo3RnhmTVQ2a2EwYUFqVHdZc0U?oc=5",
       "medio": "MultiAnime.com.mx",
-      "viral": 0.5575
+      "viral": 0.5253
     },
     {
       "id": "n-053985e2d37",
@@ -101,7 +356,92 @@
       "image": "imagenes/portada-studio-ghibli.jpg",
       "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPelN3Zmxjb3MxT3YxdzctZUhiSmZhQmh1QW5iX3JTbXpjaXNiclZxVV9OY3g0SW9iT3ZHOW5lNkxnUVZHenZnYUpCai1IWTZ2enllcEJhWHFWeENYaTc3MFB6NkxLREN6MlpJR2kwWmhRZXFQcnp0U3JmYU15aUpTUmZFeWl6OU02QjhMM05BbWJJSms1MVlvWVpVT3g2Mi1uVktJS09IbHNNM1R5M1JkazgwQ0c2Q3k4cHNmT1hTS3RsVWFodDYtTWt5ZGFOYkt5TzY5UVlmeHFsR0hkT0t5QWNLYnRkdzZIQkZJMU5lRlVXQm5HMDV3WldBUG1tdmRIbDZjcDBfeHFLbmc4MVpHSDIxcV9Qb1ZNU3pKYlE0QnRoRmlXTHg5YWxfNDNMbWNoU0pWTnhlbFFXTW54RjB1bEl6RdIB3gJBVV95cUxNczlpcXByN0FQT3hOd0ktcC1XV2lxdGtJTW1zTHpYWVlSUkFHcmxtMjVyalZ1SC1jUnRhb2Q3c2xxb1pYcEtaT1ZBNm1YNWZvdU94VXB3OFQ5Si1EenRYemJWR0VmX3VaY3BfTFVnN2UxdEMwOUlsY2dCb3h2Nk80ZWlOTjdlZjlESmRtXzM0OXV2anJvWGhTcmZ5aFNDMk5tUnpIdzk1d1BRWHlFTTRQM3BWaGFSNE9Ra0o4Z3FzaUZEdU5McnBFeU5scHVPUzlwNjl1akNIZGt6b19ncl84RWI0SzlOUWJCZXh0R2RwSXRxc1RFREJKbDQxalFPY3ZOSEN0eWlJMUpYOG9UdUl5Tmc0aTViTFRFTTU5dV90OFZxU0dJRnhCUlZRZjNSOEVMelNaaE9xRWRyeHU5UlNSX0t3blRmdFl4T3ZUUkVyTll1SlYxeG94YkczQWJ1Zw?oc=5",
       "medio": "Infobae",
-      "viral": 0.5553
+      "viral": 0.5231
+    },
+    {
+      "id": "n-c2aa3686ddf",
+      "sec": "manga",
+      "genero": "comedia",
+      "slot": 0,
+      "titulo": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
+      "entradilla": "Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films",
+      "cuerpo": [
+        "Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T04:27:49-05:00",
+      "image": "imagenes/n-c2aa3686ddf.jpg",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+      "medio": "animenewsnetwork.com",
+      "viral": 0.491
+    },
+    {
+      "id": "n-30b48920cb7",
+      "sec": "videojuegos",
+      "genero": "isekai",
+      "slot": 0,
+      "titulo": "Resident Evil Requiem Game DLC 'Echoes of Spencer' Revealed for Release on March 19",
+      "entradilla": "Resident Evil Requiem Anniversary Edition to include 'Echoes of Spencer' DLC, collab costumes, bonus videos, more extras",
+      "cuerpo": [
+        "Resident Evil Requiem Anniversary Edition to include 'Echoes of Spencer' DLC, collab costumes, bonus videos, more extras"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T04:23:18-05:00",
+      "image": "imagenes/n-30b48920cb7.jpg",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-requiem-game-dlc-echoes-of-spencer-revealed-for-release-on-march-19/.244682",
+      "medio": "animenewsnetwork.com",
+      "viral": 0.4907
+    },
+    {
+      "id": "n-f06591c8023",
+      "sec": "manga",
+      "genero": "isekai",
+      "slot": 0,
+      "titulo": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
+      "entradilla": "Atelier Peuplier animates Tail Yuzuhara's story of girl reincarnated with only destructive spells",
+      "cuerpo": [
+        "Atelier Peuplier animates Tail Yuzuhara's story of girl reincarnated with only destructive spells"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T04:00:47-05:00",
+      "image": "imagenes/n-f06591c8023.jpg",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
+      "medio": "animenewsnetwork.com",
+      "viral": 0.4892
+    },
+    {
+      "id": "n-100ef488b19",
+      "sec": "videojuegos",
+      "genero": "accion",
+      "slot": 0,
+      "titulo": "Crunchyroll Game Vault llegará a la Epic Games Store en 2027",
+      "entradilla": "Crunchyroll Game Vault llegará a la Epic Games Store en 2027 Crunchyroll",
+      "cuerpo": [
+        "Crunchyroll Game Vault llegará a la Epic Games Store en 2027 Crunchyroll"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T04:00:00+00:00",
+      "image": "imagenes/portada-frieren.jpg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMDFQMzdYUmV1Z3QtQV84a3NvWl96dEFrZXNzTS1udEFrWC1peXJIZ1JNMlBoenA5Q0VnY19EZGpScDlocEU0dFpGZGptXzdLUTczU3NxVEYta0N6MTBVd2JFMWJIMTFYbDBaSDBOc2xQdkZlcjY2a0gzQ2RLY3JpTzdEbGtoZHNiVU1kM25vQkdqTHNqUFJPclM5UkVIOF9MWDhQaU9CUy1hQVV5d0JIWUpQazE4dw?oc=5",
+      "medio": "Crunchyroll",
+      "viral": 0.5212
+    },
+    {
+      "id": "n-22ec696be04",
+      "sec": "videojuegos",
+      "genero": "accion",
+      "slot": 0,
+      "titulo": "Shinji Mikami revela 3 videojuegos en desarrollo en The Game Awards 2026",
+      "entradilla": "Shinji Mikami revela 3 videojuegos en desarrollo en The Game Awards 2026 Crunchyroll",
+      "cuerpo": [
+        "Shinji Mikami revela 3 videojuegos en desarrollo en The Game Awards 2026 Crunchyroll"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T03:01:00+00:00",
+      "image": "imagenes/portada-naruto-boruto.jpg",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMkVRZVBkWW5SYXp4cmJSbW51cmdIU1FiUWJIby1vOHQ4MFBKd1RtZU5LcW45RThSOV9Sa19FaURZbkdXZjRVX0h4MVozS2lvSXl1UkZuMTQ2blJqVl8xZ3BZVFRzRHZ5TE9nNEJ4cmFVRFNSUFBmdjBnLXpGdEFvTVRRaTgzQ0ZSbTEyZGtaZjNfWFVhYmh5YzlrTmhlNU40SWZKRjNRdC0?oc=5",
+      "medio": "Crunchyroll",
+      "viral": 0.4659
     },
     {
       "id": "n-1db13b92346",
@@ -118,7 +458,7 @@
       "image": "fondos/fallback-series.svg",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xYWlWc1lXLV9SRnFuQmVZZVRjc1hTY3RiTXNtMmUyU2dyRE1Bdk1OZTlxdGtNeVhwd1Z1LWRXMVFJNk04V2FVbks0MnhfZWVYeVFLazk0bE1xYjk0bk15amlfYnhxUDNsbjVlNQ?oc=5",
       "medio": "https://fomoera.com/",
-      "viral": 0.4974
+      "viral": 0.4653
     },
     {
       "id": "n-0c8fb409c53",
@@ -135,7 +475,7 @@
       "image": "imagenes/n-0c8fb409c53.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/the-legend-of-zelda-ocarina-of-time-wins-best-art-direction-at-the-game-awards-2026/.244665",
       "medio": "animenewsnetwork.com",
-      "viral": 0.5162
+      "viral": 0.484
     },
     {
       "id": "n-d6d3a4e0df2",
@@ -152,7 +492,7 @@
       "image": "imagenes/n-d6d3a4e0df2.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/shinji-mikami-unbound-studio-reveals-project-sanguis-2-more-games/.244673",
       "medio": "animenewsnetwork.com",
-      "viral": 0.5149
+      "viral": 0.4828
     },
     {
       "id": "n-bdf2d8107dc",
@@ -169,7 +509,24 @@
       "image": "imagenes/n-bdf2d8107dc.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/guilty-gear-strive-game-reveals-ragna-the-bloodedge-dlc-character/.244683",
       "medio": "animenewsnetwork.com",
-      "viral": 0.5134
+      "viral": 0.4812
+    },
+    {
+      "id": "n-a5c75f76360",
+      "sec": "manga",
+      "genero": "mecha",
+      "slot": 0,
+      "titulo": "'Ore to Yuu-nii!' Reveals Additional Cast, Staff, Opening Theme, Main Promo",
+      "entradilla": "The official website for the television anime adaptation of Miyuki Nakayama's Shota Oni boys love manga revealed additional cast, staff, main visual (pictured), opening theme song, and the main promotional video on Friday. The anime series will…",
+      "cuerpo": [
+        "The official website for the television anime adaptation of Miyuki Nakayama's Shota Oni boys love manga revealed additional cast, staff, main visual (pictured), opening theme song, and the main promotional video on Friday. The anime series will…"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T01:41:49-08:00",
+      "image": "imagenes/n-a5c75f76360.jpg",
+      "link": "https://myanimelist.net/news/75043911?_location=rss",
+      "medio": "myanimelist.net",
+      "viral": 0.4919
     },
     {
       "id": "n-69eb5af2f9b",
@@ -186,7 +543,24 @@
       "image": "imagenes/n-69eb5af2f9b.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/cygames-lost-order-game-launches-for-ios-android-pc-via-steam-in-2027/.244677",
       "medio": "animenewsnetwork.com",
-      "viral": 0.512
+      "viral": 0.4798
+    },
+    {
+      "id": "n-52b5f7f9995",
+      "sec": "manga",
+      "genero": "terror",
+      "slot": 0,
+      "titulo": "Manga 'Black Night Parade' Gets TV Anime in 2027",
+      "entradilla": "Production company Good Smile Company announced a television anime adaptation of Hikaru Nakamura's Black Night Parade manga on Friday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The anime series will…",
+      "cuerpo": [
+        "Production company Good Smile Company announced a television anime adaptation of Hikaru Nakamura's Black Night Parade manga on Friday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The anime series will…"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T01:20:14-08:00",
+      "image": "imagenes/n-52b5f7f9995.jpg",
+      "link": "https://myanimelist.net/news/75043889?_location=rss",
+      "medio": "myanimelist.net",
+      "viral": 0.4905
     },
     {
       "id": "n-887d6978cb1",
@@ -203,7 +577,24 @@
       "image": "imagenes/n-887d6978cb1.jpg",
       "link": "https://myanimelist.net/news/75043506?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.5213
+      "viral": 0.4892
+    },
+    {
+      "id": "n-b900fd5fdb2",
+      "sec": "manga",
+      "genero": "accion",
+      "slot": 0,
+      "titulo": "“Black Clover” Temporada 2, Capítulo 11: Hora confirmada de estreno",
+      "entradilla": "¿A qué hora sale el nuevo capítulo de Black Clover? Consulta el horario oficial en Perú, México, Argentina, España y más países para el estreno del episodio 11 este 12 de diciembre.",
+      "cuerpo": [
+        "¿A qué hora sale el nuevo capítulo de Black Clover? Consulta el horario oficial en Perú, México, Argentina, España y más países para el estreno del episodio 11 este 12 de diciembre."
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-11T01:00:00+00:00",
+      "image": "imagenes/n-b900fd5fdb2.jpg",
+      "link": "https://elcomercio.pe/respuestas/a-que-hora/black-clover-temporada-2-capitulo-11-hora-confirmada-de-estreno-anime-crunchyroll-tdpe-noticia/",
+      "medio": "El Comercio",
+      "viral": 0.5609
     },
     {
       "id": "n-529fa87f435",
@@ -220,7 +611,7 @@
       "image": "imagenes/portada-naruto-boruto.jpg",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb1VpNGdkdW9XMzI4SkZvSEpzNUVLSTVORUtzeno2Vk5FNWhWNlpsZDQ3TnRxSkRBSVhaUk1mTFE2cU9JN1ZfcWNYZXhuUDIzd3dTZ0Mtc0xSeUY5cVFybEpfeVlxQkpIVTVqdFFSU2k1dXhzY2tLMU5DZ21iYkFjVloxc1l4TVVYb2ZjUXNxSFpFZl9KZ2V2UGtlYm1zT1k?oc=5",
       "medio": "Kudasai",
-      "viral": 0.5413
+      "viral": 0.5092
     },
     {
       "id": "n-2f35329ace6",
@@ -237,7 +628,7 @@
       "image": "imagenes/n-2f35329ace6.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/persona-6-game-gives-1st-look-at-character-in-short-video/.244684",
       "medio": "animenewsnetwork.com",
-      "viral": 0.5089
+      "viral": 0.4768
     },
     {
       "id": "n-bd4e23881a0",
@@ -254,7 +645,7 @@
       "image": "imagenes/n-bd4e23881a0.jpg",
       "link": "https://myanimelist.net/news/75043839?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.5202
+      "viral": 0.488
     },
     {
       "id": "n-5f8fd870a12",
@@ -271,7 +662,7 @@
       "image": "imagenes/n-5f8fd870a12.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-veronica-remake-game-reveals-2nd-trailer/.244667",
       "medio": "animenewsnetwork.com",
-      "viral": 0.559
+      "viral": 0.5268
     },
     {
       "id": "n-1f6e8026280",
@@ -288,7 +679,7 @@
       "image": "imagenes/n-1f6e8026280.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/capcom-reveals-ace-attorney-next-chapter-game/.244685",
       "medio": "animenewsnetwork.com",
-      "viral": 0.5058
+      "viral": 0.4737
     },
     {
       "id": "n-b9455736af0",
@@ -305,7 +696,7 @@
       "image": "imagenes/n-b9455736af0.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/fromsoftware-reveals-armored-core-prisoner-vigil-game-for-2027/.244681",
       "medio": "animenewsnetwork.com",
-      "viral": 0.5028
+      "viral": 0.4707
     },
     {
       "id": "n-755adc2340a",
@@ -322,7 +713,7 @@
       "image": "imagenes/n-755adc2340a.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/resident-evil-fragments-animated-anthology-series-announced-featuring-episodes-by-mappa-wit-studio-/.244676",
       "medio": "animenewsnetwork.com",
-      "viral": 0.499
+      "viral": 0.4669
     },
     {
       "id": "n-c409d457d2d",
@@ -339,7 +730,7 @@
       "image": "imagenes/n-c409d457d2d.jpg",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-10/the-fake-alchemist-anime-reveals-visuals-2027-debut/.244655",
       "medio": "animenewsnetwork.com",
-      "viral": 0.498
+      "viral": 0.4659
     },
     {
       "id": "n-6950b583072",
@@ -356,7 +747,7 @@
       "image": "imagenes/n-6950b583072.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/fromsoftware-the-duskbloods-game-reveals-march-18-2027-release/.244675",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4976
+      "viral": 0.4654
     },
     {
       "id": "n-b3e7528fdbc",
@@ -373,7 +764,7 @@
       "image": "imagenes/n-b3e7528fdbc.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/capcom-reveals-dead-rising-wreckoning-game/.244670",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4955
+      "viral": 0.4633
     },
     {
       "id": "n-b0aa321a51b",
@@ -390,7 +781,7 @@
       "image": "imagenes/n-b0aa321a51b.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/final-fantasy-vii-revelation-game-reveals-battle-for-the-planet-trailer/.244671",
       "medio": "animenewsnetwork.com",
-      "viral": 0.5976
+      "viral": 0.5654
     },
     {
       "id": "n-06e1946198a",
@@ -407,7 +798,7 @@
       "image": "imagenes/n-06e1946198a.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/kingdom-hearts-iv-game-reveals-haunted-mansion-zootopia-worlds-in-video/.244672",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4941
+      "viral": 0.462
     },
     {
       "id": "n-aea07916106",
@@ -424,7 +815,7 @@
       "image": "imagenes/n-aea07916106.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/street-fighter-6-game-previews-dlc-character-tifa-from-final-fantasy-vii-in-video/.244668",
       "medio": "animenewsnetwork.com",
-      "viral": 0.544
+      "viral": 0.5119
     },
     {
       "id": "n-bb63764b31a",
@@ -441,7 +832,7 @@
       "image": "imagenes/n-bb63764b31a.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/tales-of-the-abyss-reprise-game-announced-for-2027/.244669",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4916
+      "viral": 0.4595
     },
     {
       "id": "n-f36e1df84bc",
@@ -458,7 +849,7 @@
       "image": "imagenes/n-f36e1df84bc.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/monster-hunter-wilds-game-ascendance-expansion-launches-open-beta-today/.244666",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4905
+      "viral": 0.4583
     },
     {
       "id": "n-bab3e1f9dfb",
@@ -475,7 +866,41 @@
       "image": "imagenes/portada-chainsaw-man.jpg",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXFNTzNZQlR0THBnQ25mTmhjY2tJSmZlZnBoRV9mM2lVM3AxU1BUY2FuVnBOdm96eHFnd0UtTU1tck1qazFhYi1KNkRHOUNjX2hQWUhPLS1NRXYzS1Q0cVpFOVZHMHRpYW9yLUU4bjMwZks1dmRzZE9Jbkw1dUlWWmo2NE5nYS1wbmZLVXpWUjRES01BWEdpcdIBngFBVV95cUxOZWxiUmc3NGM4TEJIMEhfdGp5Tl9Ba1VGNE5Ud090c0JHX0x5NE9zdExoMVJCbEVSMEhvSVFGeDZmOFhjdDY5bkpjLVBvU01HQ2pEaHprVWE1a05zRUdrUmQzNTRzYUtGYTQ1OTh4QllnNkxqVjhmLW94WlVuaEZqMXZ0ZnZOQzBLeGxYTDFtY3FYelhKUFh2ekhvZEJXQQ?oc=5",
       "medio": "Emprendedor | El medio líder de Emprendimiento y Negocios",
-      "viral": 0.4678
+      "viral": 0.4357
+    },
+    {
+      "id": "n-64b0ced031d",
+      "sec": "videojuegos",
+      "genero": "shonen",
+      "slot": 0,
+      "titulo": "7 masterpiece anime like Demon Slayer, but better",
+      "entradilla": "Demon Slayer is one of the biggest anime of the past decade, yet titles like Dororo, D. Gray-man, and Hell's Paradise beat it at its own game.",
+      "cuerpo": [
+        "Demon Slayer is one of the biggest anime of the past decade, yet titles like Dororo, D. Gray-man, and Hell's Paradise beat it at its own game."
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-10T18:00:11+00:00",
+      "image": "imagenes/portada-demon-slayer.jpg",
+      "link": "https://www.msn.com/en-us/entertainment/anime/7-masterpiece-anime-like-demon-slayer-but-better/ar-AA2jlP7u",
+      "medio": "Comic Book Resources on MSN",
+      "viral": 0.4309
+    },
+    {
+      "id": "n-1e64802dccb",
+      "sec": "manga",
+      "genero": "shonen",
+      "slot": 0,
+      "titulo": "One Piece Tops Weekly Shonen Jump's Latest Sales Ranking",
+      "entradilla": "One Piece Tops The Weekly Shonen Jump Sales Ranking With The Release of Volume 116 According to a new Oricon report, One Piece has once again topped the Weekly Shonen Jump sales ranking. The latest ...",
+      "cuerpo": [
+        "One Piece Tops The Weekly Shonen Jump Sales Ranking With The Release of Volume 116 According to a new Oricon report, One Piece has once again topped the Weekly Shonen Jump sales ranking. The latest ..."
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-12-10T17:35:00+00:00",
+      "image": "imagenes/n-1e64802dccb.jpg",
+      "link": "https://www.yahoo.com/entertainment/movies/articles/one-piece-tops-weekly-shonen-013614473.html",
+      "medio": "Yahoo",
+      "viral": 0.4759
     },
     {
       "id": "n-542ca13a562",
@@ -492,7 +917,7 @@
       "image": "imagenes/n-542ca13a562.jpg",
       "link": "https://gamerant.com/one-piece-top-weekly-shonen-jumps-latest-sales-ranking/",
       "medio": "Game Rant",
-      "viral": 0.4552
+      "viral": 0.4697
     },
     {
       "id": "n-970539ab05f",
@@ -509,7 +934,7 @@
       "image": "imagenes/n-970539ab05f.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4708
+      "viral": 0.4386
     },
     {
       "id": "n-1c24ce5c304",
@@ -526,7 +951,7 @@
       "image": "imagenes/portada-naruto-boruto.jpg",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTXg4THY3bWRIQUd1RjRTd191Wk0yTURkY1J2ZEhTQTRra2RJYm5IZlctUXFCNHlhOWYxSm9EVHlEbUF6Q1gxZUxXN2w4dDhhNDRvQ19zUHM4N1c5b3J5Wi1KWmJJTUprRF9EV2xDSGZmT2xtZWRseFZ1RlpEel91LUt3?oc=5",
       "medio": "Anmo Sugoi",
-      "viral": 0.5431
+      "viral": 0.511
     },
     {
       "id": "n-1e2c72a7175",
@@ -543,7 +968,7 @@
       "image": "imagenes/portada-death-note.jpg",
       "link": "https://www.msn.com/en-us/entertainment/anime/7-classic-90s-anime-that-aged-like-milk/ar-AA2jkKKj",
       "medio": "Comic Book Resources on MSN",
-      "viral": 0.4368
+      "viral": 0.4046
     },
     {
       "id": "n-8b10160bacf",
@@ -560,7 +985,7 @@
       "image": "imagenes/portada-attack-on-titan.jpg",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMnd5TktiY193S2dvY3E1R2JhQ3J3UnNYWllIUTlocHZ4cjFLaFk5ZmllTzdLZzhna2xxa3d1VmFacUlIa2hoUDlWcWV6eWxfTjZ5cnUyWnZTVnJaUEpHck9qcGVraGRXZlVFNVdZYVBrcXZ5WTNpeEp6TnVuNGtaRjg5Q1dvdUVaZ2NuMFlhUEMyUlJ1ejJuT3Z6UG5lNWs?oc=5",
       "medio": "MultiAnime.com.mx",
-      "viral": 0.4874
+      "viral": 0.4552
     },
     {
       "id": "n-18bc161bb13",
@@ -577,7 +1002,7 @@
       "image": "imagenes/n-18bc161bb13.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/netflix-streams-grotesqqque-anime-film-worldwide-on-december-25/.244654",
       "medio": "animenewsnetwork.com",
-      "viral": 0.505
+      "viral": 0.4729
     },
     {
       "id": "n-f8d8383c0cf",
@@ -594,7 +1019,7 @@
       "image": "fondos/fallback-manga.svg",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzF4dU45OWs0ZTdFcTQzR1VFTFRJSEphcjZGd19GRWQ5Tk1HeEdlQnJuTXo5dEZKN2NXeHVkek5jcVZ5TGlFRk93OFl0UGY4WjFMcmpqS1VhU2U4YkludGRLTG45bkhNUEIyMnd2ellNT1d2ei1Xc0JoeUxIeE56T21Nd0UxbEZtaDVnYzFoWmRFVnhxOGZNNS1FaXB6Z1RmUVp2ZC1vR1FYaEU?oc=5",
       "medio": "MultiAnime.com.mx",
-      "viral": 0.434
+      "viral": 0.4019
     },
     {
       "id": "n-444832ab52d",
@@ -611,7 +1036,7 @@
       "image": "imagenes/portada-jujutsu-kaisen.jpg",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUJsYmpqaVBDT2MzaVllN25IcXJoWDhadDlNQW8yZHd1czhidmk5dXVjdTRleDNXODBCYVFTMU5BWFVqZ2JMYldfUy10eWMxVTA1Zk9vdld1LWI3WVZmWDRsdkpOend6Sjg5SFRfcUVjNG9kZTdEa2M4WTdBblhHelhHb2Z4SEFaenlPZzR5N0tNREVFeVl5WUVEemRPM2ZtcmM0LQ?oc=5",
       "medio": "MultiAnime.com.mx",
-      "viral": 0.4775
+      "viral": 0.4454
     },
     {
       "id": "n-1042aa33c3d",
@@ -628,7 +1053,7 @@
       "image": "imagenes/n-1042aa33c3d.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/godzilla-minus-zero-falls-to-no.3-chiikawa-anime-film-to-no.4-in-japan/.244590",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4445
+      "viral": 0.4124
     },
     {
       "id": "n-01e03b2a0e8",
@@ -645,7 +1070,7 @@
       "image": "imagenes/n-01e03b2a0e8.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4406
+      "viral": 0.4084
     },
     {
       "id": "n-2010478fa5b",
@@ -662,7 +1087,7 @@
       "image": "imagenes/n-2010478fa5b.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/seven-sleeping-beauties-anime-casts-toshiki-kumagai/.244652",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4388
+      "viral": 0.4067
     },
     {
       "id": "n-857ef35bb10",
@@ -679,7 +1104,7 @@
       "image": "imagenes/n-857ef35bb10.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/nabe-ni-tama-wo-ukenagara-anime-new-video-reveals-more-cast-and-staff-theme-songs-january-5-debut/.244651",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4373
+      "viral": 0.4051
     },
     {
       "id": "n-97e30275710",
@@ -696,7 +1121,7 @@
       "image": "imagenes/portada-my-hero-academia.jpg",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FWDNEX1lubXl1U1UybkFYWm9VTzhMYVozTGdZdUVORGFpN2lYTlJ0M2ZiMWJLdnYtdFd0cU0zeE9STVJrdW9uSFBsUXo3TGlKZnlqUWZuYVk1QUlDVGpheS1zd0NIWUJicWl2T0tXdGRZb1Nq?oc=5",
       "medio": "Anmo Sugoi",
-      "viral": 0.4168
+      "viral": 0.3846
     },
     {
       "id": "n-c285280801e",
@@ -713,7 +1138,7 @@
       "image": "imagenes/n-c285280801e.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/pole-princess-croix-du-nord-cg-theatrical-anime-reveals-trailer-more-cast/.244650",
       "medio": "animenewsnetwork.com",
-      "viral": 0.484
+      "viral": 0.4519
     },
     {
       "id": "n-416ccbd5a7f",
@@ -730,7 +1155,7 @@
       "image": "fondos/fallback-series.svg",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUh3VzEzempJQ1EtU2tFRldRQURlRkJRSDQ1V09veHdnaVBfS0tLaUw2VHByVmRWRHFxWlYwX3BYbDFKdTJ0WW1oeW5sd1czaTFLVVEwVUw2c0Z1a09nY3M1ZHprMWdLZEUwM2EwcXlwNnNteWhOaktpTkJnWXk5ZmhNT1hZdTJEZ1RaUG5hME5iTmg1ekg5RkNWRVVfdVdwbHdqSg?oc=5",
       "medio": "MultiAnime.com.mx",
-      "viral": 0.4126
+      "viral": 0.3805
     },
     {
       "id": "n-0456db79662",
@@ -747,7 +1172,7 @@
       "image": "imagenes/n-0456db79662.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/koma-dori-mofmof-parade-stop-motion-anime-reveals-promo-video-more-staff-january-10-debut/.244648",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4288
+      "viral": 0.3966
     },
     {
       "id": "n-88f6c0ad7d6",
@@ -764,7 +1189,7 @@
       "image": "imagenes/n-88f6c0ad7d6.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/patlabor-ezy-anime-file-3-film-reveals-trailer/.244649",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4784
+      "viral": 0.4462
     },
     {
       "id": "n-b9240844c0d",
@@ -781,7 +1206,7 @@
       "image": "imagenes/n-b9240844c0d.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-10/midori-yuma-maydare-tensei-monogatari-novels-get-anime-adaptation/.244645",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4236
+      "viral": 0.3914
     },
     {
       "id": "n-dae1a567210",
@@ -798,7 +1223,7 @@
       "image": "imagenes/n-dae1a567210.jpg",
       "link": "https://myanimelist.net/news/75040837?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.435
+      "viral": 0.4028
     },
     {
       "id": "n-d1aeaba4b37",
@@ -815,7 +1240,7 @@
       "image": "imagenes/portada-jojo.jpg",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcExNSGc1TU5CUFVFSDdGUm0tNFM4ZzkzVU12QnFRLUw5NmtmSWdUM2JhQjBMcWJtbEtLNkN3dGRKdXByeV84dDVSTDFkekJsLURVaGNiYTlRVWVEYUZfQ0NQMXEzZGNnd29BUVRRZzRJR1IzaTRCUmhwdFIxUERISEhvRHBPdw?oc=5",
       "medio": "geekzilla.tech",
-      "viral": 0.4522
+      "viral": 0.4201
     },
     {
       "id": "n-d2ae9e9a97d",
@@ -832,7 +1257,7 @@
       "image": "imagenes/n-d2ae9e9a97d.jpg",
       "link": "https://myanimelist.net/news/75040710?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.4302
+      "viral": 0.3981
     },
     {
       "id": "n-eb669da6b51",
@@ -849,7 +1274,7 @@
       "image": "imagenes/n-eb669da6b51.jpg",
       "link": "https://myanimelist.net/news/75040348?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.4133
+      "viral": 0.3811
     },
     {
       "id": "n-a0023a979c7",
@@ -866,7 +1291,7 @@
       "image": "imagenes/n-a0023a979c7.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/anjo-the-mischievous-gal-manga-has-anime-in-the-works/.244639",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3995
+      "viral": 0.3674
     },
     {
       "id": "n-8c297daa53c",
@@ -883,7 +1308,7 @@
       "image": "imagenes/n-8c297daa53c.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/tsumiki-ogami-not-so-ordinary-life-manga-gets-tv-anime-in-2027/.244638",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3978
+      "viral": 0.3657
     },
     {
       "id": "n-c7be5d00a28",
@@ -900,7 +1325,7 @@
       "image": "fondos/fallback-videojuegos.svg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2hCNmRLaEc3LWVhYUhMaW1oOWhWc1FfUmd3Q0tLUFpCUElCNUNpSHRFVTBwUFhTOWo0YjZNNTg5V2xGVkVzMURCV3Rya2FwMjc4R0YzT193d2otTHdLdzB0SzZ2Z3dhVmZWS0RsdG15Qm9VMTEzd1BiYlZRYmpqOWptTUw5ckpQNUdJMVhtYjFfbTE2TVRpYjVVT0tVaG4wcnFkX18xZFIxbEt5OWNuS2dHOS1Gdw?oc=5",
       "medio": "Crunchyroll",
-      "viral": 0.429
+      "viral": 0.3969
     },
     {
       "id": "n-eb91ccef365",
@@ -917,7 +1342,7 @@
       "image": "imagenes/n-eb91ccef365.jpg",
       "link": "https://myanimelist.net/news/75040162?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.4086
+      "viral": 0.3765
     },
     {
       "id": "n-9b3c6f2560c",
@@ -934,7 +1359,7 @@
       "image": "imagenes/portada-naruto-boruto.jpg",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lN1l0ZDNqdGRmS01xNlZfemkxV1hoX0NuMVJRWDNNUlNOR040VGVMSXZ4M3AtVmNSVV81YTZ5SFZvbkRSa1ZFdGVjWnBITF9iSnJFbktLc1V5X1RNUmJ6RGw2M2dCRVduMVM1TG530gFzQVVfeXFMTlZwUUNfV2EwQmk5RW45VnlEMVpkMF96RkItYVFLXzdrX3RTdFQ3YTNrU3ZDZGg3Y2E4TWtZVEhBMDhvbkQySVpOQ2lJa3dSby13d2txNGR1ZHNGYjNxR1FsVGFjYlRTa0JsSnFGa21Pd0xyOA?oc=5",
       "medio": "SensaCine.com",
-      "viral": 0.3774
+      "viral": 0.3453
     },
     {
       "id": "n-8c214296171",
@@ -951,7 +1376,7 @@
       "image": "imagenes/n-8c214296171.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/strategic-lovers-manga-ends-with-13th-volume/.244635",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3911
+      "viral": 0.3589
     },
     {
       "id": "n-33e0da27520",
@@ -968,7 +1393,7 @@
       "image": "imagenes/n-33e0da27520.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/daiju-yanauchi-launches-new-gaaaaaap-manga/.244606",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3872
+      "viral": 0.355
     },
     {
       "id": "n-f3036694e27",
@@ -985,7 +1410,7 @@
       "image": "imagenes/n-f3036694e27.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/j-novel-club-announces-print-releases-for-the-oblivious-saint-cant-contain-her-power-nia-liston-/.244629",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3833
+      "viral": 0.3512
     },
     {
       "id": "n-78193fc5cca",
@@ -1002,7 +1427,7 @@
       "image": "imagenes/portada-studio-ghibli.jpg",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcEpobWloanM2REtpS2RiRmZnWlFmTW5vc3Q3ZWtkZnhjNkFScjh4MGpBNFMtcWQ1M2Zyck5MU2Y2bnRma0ZZZ2dxQjE2TV9IbEtQZ1owTFBVcmZqanJiZllmNXp6cXNKc0tYelRLaW9pTFhFNVcyTTFFNFl5Vjd2akFOT3RvR3MwZlJJbU83SHJ4Z0txeXR2TDJlU1U2SnlTQU1Oa0VhaEdnZjE4TjJscFN3R1Y0bFlwVXNoTm02dGlHVm_SAcgBQVVfeXFMTjBZNVUwNl83QXV3REt5MERCeVo4SlhYcEkwY2V3b1puMGJLZXh0alduWExNYmxxQks4d0plOElsUFhTQW1tcGJmZzRzT1RZUGlvWUdaeEJpblNmSGdzMXJkVmk4TkxKaUFuUk5HVm8wa3BzWG05VXVkc0tVRTZuVFU3Z2Z5MWVoWU4zSVI5QlRZTGMxQnRDcjRsZ2ZZQ3BRLU1fRE5WU0JzczB0Qk1mT0hrX0NOaFgzaFRHcmpxd3ZsSERDTW83MEg?oc=5",
       "medio": "iXBT.games",
-      "viral": 0.3602
+      "viral": 0.3281
     },
     {
       "id": "n-124f8ff34d4",
@@ -1019,7 +1444,7 @@
       "image": "imagenes/portada-chainsaw-man.jpg",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZlJLSmhjWlVOelJyZF9sVkF6VnU5TUt1SlEwRnZvbUl1aTBHRS1BTXA3TUY5NTNPZXVpdTFSbHRvVjg3ODdXNW9XdkFyOWJWalRNYUhOdkNqLWkybDhjMGFXbU9MYXVnbDNBN3l2X1NIbXpSWjBsbWxUODJqOF95Tkhlb1ZxNktESXh4Smd3V3dXWHhMRWk4WG5R?oc=5",
       "medio": "Crunchyroll",
-      "viral": 0.4114
+      "viral": 0.3793
     },
     {
       "id": "n-bcc8619ae8f",
@@ -1036,7 +1461,7 @@
       "image": "imagenes/n-bcc8619ae8f.jpg",
       "link": "https://myanimelist.net/news/75039391?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.3906
+      "viral": 0.3585
     },
     {
       "id": "n-bcd8003ba0f",
@@ -1053,7 +1478,7 @@
       "image": "imagenes/n-bcd8003ba0f.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/lalliance-new-york-animation-first-2027-fest-screens-u.s-premiere-of-a-new-dawn-anime-film-on-/.244630",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3697
+      "viral": 0.3375
     },
     {
       "id": "n-16caa305ac0",
@@ -1070,7 +1495,7 @@
       "image": "imagenes/n-16caa305ac0.jpg",
       "link": "https://criticalhits.com.br/anime/anime-de-doom-breaker-chega-em-2027-com-trailer-de-fantasia/",
       "medio": "Critical Hits",
-      "viral": 0.4011
+      "viral": 0.3689
     },
     {
       "id": "n-28a27cfac42",
@@ -1087,7 +1512,7 @@
       "image": "imagenes/n-28a27cfac42.jpg",
       "link": "https://myanimelist.net/news/75038780?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.38
+      "viral": 0.3478
     },
     {
       "id": "n-7dd9b6f6c0f",
@@ -1104,7 +1529,7 @@
       "image": "imagenes/n-7dd9b6f6c0f.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/magic-knight-rayearth-anime-2nd-part-airs-on-january-6/.244626",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3659
+      "viral": 0.3337
     },
     {
       "id": "n-19bbb916b01",
@@ -1121,7 +1546,7 @@
       "image": "imagenes/n-19bbb916b01.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/the-fable-season-2-anime-main-trailer-reveals-opening-theme-song/.244616",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4096
+      "viral": 0.3775
     },
     {
       "id": "n-a86e5c2e051",
@@ -1138,7 +1563,7 @@
       "image": "imagenes/n-a86e5c2e051.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/live-action-sonic-the-hedgehog-4-film-trailer-introduces-amy-metal-sonic/.244623",
       "medio": "animenewsnetwork.com",
-      "viral": 0.4094
+      "viral": 0.3773
     },
     {
       "id": "n-28144c96948",
@@ -1155,7 +1580,7 @@
       "image": "imagenes/n-28144c96948.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/the-apothecary-diaries-the-late-lady-treasure-film-screens-in-n-america-on-march-26/.244624",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3573
+      "viral": 0.3252
     },
     {
       "id": "n-a114e2fb4cd",
@@ -1172,7 +1597,7 @@
       "image": "imagenes/portada-my-hero-academia.jpg",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLVlZN21FTEdHckNmeGwzZnRGU1FiYkhiTDJRQS1ZelVTYWhWWk5IeEszbTJXUTh5eE5KN3gyT0VQMVlXUmZjU0dqbngxVy1xVHIzRzFNRVBuTjJWMEZfZ1JZdEFGVDBYYWZiekIzQThPSFI3WkZhNF9GSDNIT3VDNTVzbkp5RWNvU2p1S0xJeUtfMzg?oc=5",
       "medio": "Kotaku en Español",
-      "viral": 0.4395
+      "viral": 0.4074
     },
     {
       "id": "n-90124fb50cc",
@@ -1189,7 +1614,7 @@
       "image": "fondos/fallback-estrenos.svg",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qZ2w3MmEtMDhBSWRaZjduR0p3X2x1OFpHWEhVOFRkYzY5Y3ZNMWV5MEdkclQ2TlRkSTFjUDEyZllfSkxqcHFlcTRjYVNzVklDcVRYSTk3RWNrUUxq?oc=5",
       "medio": "FuransuJapon",
-      "viral": 0.3875
+      "viral": 0.3553
     },
     {
       "id": "n-70f5ce8e7f9",
@@ -1206,7 +1631,7 @@
       "image": "imagenes/n-70f5ce8e7f9.jpg",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTy1MaWJMRDJoVHVJcnhlLTRnYmV4Rk1BWnYwX3JhSEt2Y0FGOXRMalY4MUZ4UlI0REhZSXljTE5kcXRlemMyY3o1Y0tHTm90QzYzSlo0dE5NS3hNX0tNakd4YnZlcEFTcV9kVERkMm9aNW1hd3VxalNkUVRxeEYyczhNU0lzZw?oc=5",
       "medio": "Los Lunes Seriéfilos",
-      "viral": 0.4356
+      "viral": 0.4034
     },
     {
       "id": "n-3472ed43c42",
@@ -1223,7 +1648,7 @@
       "image": "imagenes/n-3472ed43c42.jpg",
       "link": "https://gamerant.com/anime-shonen-best-berserker-transformations/",
       "medio": "Game Rant",
-      "viral": 0.3289
+      "viral": 0.2968
     },
     {
       "id": "n-df9ccc61fd2",
@@ -1240,7 +1665,7 @@
       "image": "imagenes/n-df9ccc61fd2.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/golden-kamuy-anime-final-arc-to-play-in-japanese-theaters-on-march-26-before-tv-airing/.244621",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3983
+      "viral": 0.3662
     },
     {
       "id": "n-a4ef45d44fa",
@@ -1257,7 +1682,7 @@
       "image": "imagenes/n-a4ef45d44fa.jpg",
       "link": "https://timesofindia.indiatimes.com/entertainment/anime/one-piece-roronoa-zoros-wt100-success-earns-him-a-special-weekly-shonen-jump-appearance-this-month/articleshow/136587713.cms",
       "medio": "The Times of India",
-      "viral": 0.3249
+      "viral": 0.2928
     },
     {
       "id": "n-0b6d87fe5f2",
@@ -1274,7 +1699,7 @@
       "image": "imagenes/n-0b6d87fe5f2.jpg",
       "link": "https://elcomercio.pe/respuestas/cuando/gachiakuta-temporada-2-trailer-oficial-y-fecha-de-estreno-anime-crunchyroll-tdpe-noticia/",
       "medio": "El Comercio",
-      "viral": 0.4773
+      "viral": 0.4451
     },
     {
       "id": "n-dd10ac90dfc",
@@ -1291,7 +1716,7 @@
       "image": "imagenes/n-dd10ac90dfc.jpg",
       "link": "https://comicbook.com/anime/news/shonen-jumps-coolest-series-might-get-an-anime-after-just-2-years/",
       "medio": "ComicBook.com",
-      "viral": 0.3229
+      "viral": 0.2907
     },
     {
       "id": "n-26bb90cc8ca",
@@ -1308,7 +1733,7 @@
       "image": "imagenes/n-26bb90cc8ca.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/are-you-a-landmine-chihara-san-anime-unveils-new-video-more-cast-theme-songs/.244620",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3409
+      "viral": 0.3087
     },
     {
       "id": "n-d95e0046c18",
@@ -1325,7 +1750,7 @@
       "image": "imagenes/portada-fairy-tail.jpg",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxelhXTlNrYTYwVXczVzRFMFo4cEIxN0pfZ0VnQS14Zkt1QlpxSndiV1dWRTdtTVFseFFsUnhrR01VdDVDTW4wRXdPZmhnM0h6bWM2QTNGRDNXUGFyMDJKRVZtRTNIOHBsN3E4YmNOcw?oc=5",
       "medio": "Anmo Sugoi",
-      "viral": 0.321
+      "viral": 0.2888
     },
     {
       "id": "n-e652764995e",
@@ -1342,7 +1767,7 @@
       "image": "imagenes/n-e652764995e.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/live-action-im-kodama-kawashiri-series-unveils-theme-song-artist/.244618",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3396
+      "viral": 0.3075
     },
     {
       "id": "n-b6548161921",
@@ -1359,7 +1784,7 @@
       "image": "imagenes/n-b6548161921.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/sss-class-revival-hunter-anime-new-video-unveils-more-staff-opening-song-january-6-debut/.244619",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3381
+      "viral": 0.306
     },
     {
       "id": "n-dda52a41ec3",
@@ -1376,7 +1801,7 @@
       "image": "imagenes/n-dda52a41ec3.jpg",
       "link": "https://comicbook.com/anime/news/legendary-isekai-reboot-confirms-2027-return-date-after-season-finale/",
       "medio": "ComicBook.com",
-      "viral": 0.316
+      "viral": 0.2839
     },
     {
       "id": "n-bd9d4d68e15",
@@ -1393,7 +1818,7 @@
       "image": "imagenes/n-bd9d4d68e15.jpg",
       "link": "https://myanimelist.net/news/75037333?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.3394
+      "viral": 0.3073
     },
     {
       "id": "n-96fe55687b2",
@@ -1410,7 +1835,7 @@
       "image": "imagenes/n-96fe55687b2.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/p.a-works-shirobako-anime-gets-live-action-film-next-spring/.244615",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3267
+      "viral": 0.2945
     },
     {
       "id": "n-fdb50863301",
@@ -1427,7 +1852,7 @@
       "image": "imagenes/n-fdb50863301.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/kono-manga-ga-sugoi-editors-unveil-top-2027-manga/.244614",
       "medio": "animenewsnetwork.com",
-      "viral": 0.325
+      "viral": 0.2928
     },
     {
       "id": "n-ca243194828",
@@ -1444,7 +1869,7 @@
       "image": "imagenes/n-ca243194828.jpg",
       "link": "https://myanimelist.net/news/75037239?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.3365
+      "viral": 0.3043
     },
     {
       "id": "n-07662b1c4df",
@@ -1461,7 +1886,7 @@
       "image": "imagenes/n-07662b1c4df.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-09/shinovi-nexus-senran-kagura-game-launches-on-december-1-after-delay/.244569",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3229
+      "viral": 0.2907
     },
     {
       "id": "n-d91cbd4507f",
@@ -1478,7 +1903,7 @@
       "image": "imagenes/n-d91cbd4507f.jpg",
       "link": "https://myanimelist.net/news/75037109?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.3304
+      "viral": 0.2983
     },
     {
       "id": "n-d619e295b35",
@@ -1495,7 +1920,7 @@
       "image": "imagenes/n-d619e295b35.jpg",
       "link": "https://myanimelist.net/news/75037045?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.3276
+      "viral": 0.2954
     },
     {
       "id": "n-8af6c3e9142",
@@ -1512,7 +1937,7 @@
       "image": "imagenes/n-8af6c3e9142.jpg",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBubHZyZEJNZUtZNWYtcFZaWlhjbEhOMjYtX19uWkpPdFNaV3RsSEExSGRCTWZMU3BBamdJZkFma2RIaUN1Ujg1UldOMnVnNUhDdmYzQUc0Ti1UX1VwVExVYnd6YXhnSTh4d2VpaFN2VFEzZkZXOVE?oc=5",
       "medio": "Anmo Sugoi",
-      "viral": 0.2875
+      "viral": 0.2553
     },
     {
       "id": "n-e2d4c9a0560",
@@ -1529,7 +1954,7 @@
       "image": "imagenes/n-e2d4c9a0560.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/the-seven-deadly-sins-four-knights-of-the-apocalypse-manga-to-enter-final-arc/.244608",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3575
+      "viral": 0.3254
     },
     {
       "id": "n-075300dfb98",
@@ -1546,7 +1971,7 @@
       "image": "imagenes/n-075300dfb98.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3036
+      "viral": 0.2714
     },
     {
       "id": "n-1aefe324e6f",
@@ -1563,7 +1988,7 @@
       "image": "imagenes/n-1aefe324e6f.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/the-invisible-man-and-his-soon-to-be-wife-iwatobineko-launches-new-manga/.244579",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2997
+      "viral": 0.2675
     },
     {
       "id": "n-90ae6d37f8d",
@@ -1580,7 +2005,7 @@
       "image": "imagenes/portada-one-piece.jpg",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aeW15eFA0Vjd1SUYtTjBYbEp1SHlxWEtWUk1zUWl2Ym53a093WXl6bXFBYmtSYzRKaEZLTWlKT21BZDA0LUZMd25JcW5sSTRpSDd5U1dEUUJOczJ0SkJydDNRZ3Q1em4zaWJld19lVW16S3pUblBGTllldko?oc=5",
       "medio": "PC Master Race Latinoamérica",
-      "viral": 0.2767
+      "viral": 0.2446
     },
     {
       "id": "n-8b38c41d537",
@@ -1597,7 +2022,7 @@
       "image": "imagenes/n-8b38c41d537.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/puzzle-and-dragons-franchise-gets-first-pc-spinoff-game-task-bar-and-dragons/.244602",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2958
+      "viral": 0.2636
     },
     {
       "id": "n-9dcfa310b6b",
@@ -1614,7 +2039,7 @@
       "image": "imagenes/portada-attack-on-titan.jpg",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbGYtbUNzV2dHZktWU1FoNnIxXzF2bFhkb3IxX0pXcTlxUGJjd19hR19ZRUtvbWVaVmpmYlNIWGpiZ0Y0WUFxQ2VmQUxua2owMWxnZldHcGtRbHR5TEUzWkhLRlZRRWp3WmU3eWdINDVMR3hFeTBrazV6M25vRGUwZy03VFdLMkV4TXpUbkZpdllZOUhSV3BNbllXN2dsX25wX19BYlhtVno4TGI2UTQ3eWZoU0VLVUd5UzRjZmlIZkI4VWZ4S3NYckQtQUVQamg0WVB5VtIB1AFBVV95cUxPbGYtbUNzV2dHZktWU1FoNnIxXzF2bFhkb3IxX0pXcTlxUGJjd19hR19ZRUtvbWVaVmpmYlNIWGpiZ0Y0WUFxQ2VmQUxua2owMWxnZldHcGtRbHR5TEUzWkhLRlZRRWp3WmU3eWdINDVMR3hFeTBrazV6M25vRGUwZy03VFdLMkV4TXpUbkZpdllZOUhSV3BNbllXN2dsX25wX19BYlhtVno4TGI2UTQ3eWZoU0VLVUd5UzRjZmlIZkI4VWZ4S3NYckQtQUVQamg0WVB5Vg?oc=5",
       "medio": "iXBT.games",
-      "viral": 0.2741
+      "viral": 0.242
     },
     {
       "id": "n-bc8ef0ea64a",
@@ -1631,7 +2056,7 @@
       "image": "imagenes/n-bc8ef0ea64a.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/voice-actor-jun-hazumi-dies-at-92/.244573",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2919
+      "viral": 0.2597
     },
     {
       "id": "n-55d437b5a0f",
@@ -1648,7 +2073,7 @@
       "image": "imagenes/n-55d437b5a0f.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/good-smile-company-partially-restores-account-logins-following-data-breach-of-online-store/.244566",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2899
+      "viral": 0.2578
     },
     {
       "id": "n-a2c655864ba",
@@ -1665,7 +2090,7 @@
       "image": "fondos/fallback-manga.svg",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUWJHaEhldDNZMzhhbG1FVnpQdmsyVHRRc1NUaDVOOW8xY3ZaZVpsVlBUb211R0EtaTRDMEtEbndOM0lnVThpSjVKdWdHb3dsYUxqZ0JPcVd3OVNvY0lNZW1Pbm1STnJxMEt5Wkt5S3h2RXlYTmhzc3h6RXRNTEg2WU5WLS1fdERqOU5ITUx3djE3MmQyRVQ3OG9vLUtONmNzTVZwXzI2VC1GTkw2R3MxSVRkU3FfakNIbkh0N2tTVWNJNE5aeHQwSklIOXZUUVVJcm03UjBmdnB3aDRfRlBHWmFNOGNESTMya09vR1NzYlpvU2wyNEtzYg?oc=5",
       "medio": "LEVELUP",
-      "viral": 0.27
+      "viral": 0.242
     },
     {
       "id": "n-c0dd19b0fc4",
@@ -1682,7 +2107,7 @@
       "image": "imagenes/n-c0dd19b0fc4.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3394
+      "viral": 0.3073
     },
     {
       "id": "n-735cb560d12",
@@ -1699,7 +2124,7 @@
       "image": "imagenes/n-735cb560d12.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/godzilla-x-kong-supernova-film-unveils-teaser-trailer/.244605",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3385
+      "viral": 0.3063
     },
     {
       "id": "n-cae31d94ce4",
@@ -1716,7 +2141,7 @@
       "image": "imagenes/n-cae31d94ce4.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/strangers-publishing-licenses-hitomoji-tatsumi-dragon-hunters-and-other-stories-manga/.244601",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2841
+      "viral": 0.252
     },
     {
       "id": "n-47c2b9a67d1",
@@ -1733,7 +2158,7 @@
       "image": "imagenes/n-47c2b9a67d1.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-one-piece-series-season-2-nominated-for-multiple-awards-at-children-and-family-emmys/.244596",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2802
+      "viral": 0.2481
     },
     {
       "id": "n-556c2134c4a",
@@ -1750,7 +2175,7 @@
       "image": "imagenes/n-556c2134c4a.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/gkids-acquires-ghost-end-of-night-anime-film/.244599",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2783
+      "viral": 0.2461
     },
     {
       "id": "n-120d330b075",
@@ -1767,7 +2192,7 @@
       "image": "imagenes/n-120d330b075.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/p.a-works-animates-crunchyroll-in-flight-video-for-delta/.244595",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3227
+      "viral": 0.2935
     },
     {
       "id": "n-4342c16111a",
@@ -1784,7 +2209,7 @@
       "image": "imagenes/n-4342c16111a.jpg",
       "link": "https://fandomwire.com/new-isekai-anime-of-2027-worth-waiting-for-ranked/",
       "medio": "FandomWire",
-      "viral": 0.2511
+      "viral": 0.242
     },
     {
       "id": "n-b4a3be13a2b",
@@ -1801,7 +2226,7 @@
       "image": "imagenes/n-b4a3be13a2b.jpg",
       "link": "https://www.msn.com/en-us/entertainment/anime/7-lost-mecha-anime-you-can-t-watch-legally-anymore/ar-AA2jaCel",
       "medio": "Comic Book Resources on MSN",
-      "viral": 0.2502
+      "viral": 0.242
     },
     {
       "id": "n-67acc574d22",
@@ -1818,7 +2243,7 @@
       "image": "imagenes/n-67acc574d22.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-sonic-the-hedgehog-4-film-video-clip-teases-upcoming-trailer-on-december-9/.244594",
       "medio": "animenewsnetwork.com",
-      "viral": 0.3201
+      "viral": 0.2935
     },
     {
       "id": "n-d6e30e90d7e",
@@ -1852,7 +2277,7 @@
       "image": "imagenes/n-07dc5beec2c.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/pokemon-wild-card-anime-film-2nd-teaser-confirms-real-world-setting-summer-2027-opening/.244589",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2538
+      "viral": 0.242
     },
     {
       "id": "n-1b290b5959a",
@@ -1869,7 +2294,7 @@
       "image": "imagenes/n-1b290b5959a.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/josemaru-short-anime-new-video-reveals-theme-song/.244587",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2488
+      "viral": 0.242
     },
     {
       "id": "n-fe3d21b7744",
@@ -1886,7 +2311,7 @@
       "image": "imagenes/n-fe3d21b7744.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/shangri-la-frontier-season-3-main-promo-video-unveils-theme-songs/.244588",
       "medio": "animenewsnetwork.com",
-      "viral": 0.2479
+      "viral": 0.242
     },
     {
       "id": "n-08e5a0eda9a",
@@ -1903,7 +2328,7 @@
       "image": "imagenes/n-08e5a0eda9a.jpg",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586",
       "medio": "animenewsnetwork.com",
-      "viral": 0.245
+      "viral": 0.242
     },
     {
       "id": "n-35c5baa459a",
@@ -1954,7 +2379,7 @@
       "image": "imagenes/n-ab39abead35.jpg",
       "link": "https://myanimelist.net/news/75033704?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.2459
+      "viral": 0.242
     },
     {
       "id": "n-9aa85e4a2a1",
@@ -1971,7 +2396,7 @@
       "image": "imagenes/n-9aa85e4a2a1.jpg",
       "link": "https://myanimelist.net/news/75033653?_location=rss",
       "medio": "myanimelist.net",
-      "viral": 0.2442
+      "viral": 0.242
     },
     {
       "id": "n-ad2c6ef399b",
@@ -6717,445 +7142,37 @@
       "viral": 0.3401
     },
     {
-      "id": "n-308c6c697d5",
-      "sec": "peliculas",
+      "id": "n-98d1833d9ef",
+      "sec": "videojuegos",
       "genero": "mecha",
       "slot": 0,
-      "titulo": "New ‘Voltron’ Movie Trailer Shows That Amazon Doesn’t Understand Mecha",
-      "entradilla": "Legendary Defender' from a few years back, Amazon is now doing a live-action movie of 'Voltron', and it already looks off.",
+      "titulo": "Cómo entrar al universo Gundam sin haber visto anime de mechas",
+      "entradilla": "Cómo entrar al universo Gundam sin haber visto anime de mechas Nintenderos",
       "cuerpo": [
-        "Legendary Defender' from a few years back, Amazon is now doing a live-action movie of 'Voltron', and it already looks off."
+        "Cómo entrar al universo Gundam sin haber visto anime de mechas Nintenderos"
       ],
       "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T17:23:00+00:00",
-      "image": "imagenes/n-308c6c697d5.jpg",
-      "link": "https://www.yahoo.com/entertainment/movies/trailers/articles/voltron-movie-trailer-shows-amazon-012338957.html",
-      "medio": "Yahoo",
-      "viral": 0.3401
-    },
-    {
-      "id": "n-26b56c7446b",
-      "sec": "manga",
-      "genero": "shonen",
-      "slot": 0,
-      "titulo": "Manga 'Sousou no Frieren' Resumes in 2027",
-      "entradilla": "The official X account for Kanehito Yamada and Tsukasa Abe's Sousou no Frieren (Frieren: Beyond Journey's End) manga announced on Wednesday that the main series is scheduled to resume serialization in Weekly Shounen Sunday magazine in 2027. The…",
-      "cuerpo": [
-        "The official X account for Kanehito Yamada and Tsukasa Abe's Sousou no Frieren (Frieren: Beyond Journey's End) manga announced on Wednesday that the main series is scheduled to resume serialization in Weekly Shounen Sunday magazine in 2027. The…"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T15:50:13-08:00",
-      "image": "imagenes/n-26b56c7446b.jpg",
-      "link": "https://myanimelist.net/news/75008258?_location=rss",
-      "medio": "myanimelist.net",
+      "fecha": "2026-10-27T07:00:00+00:00",
+      "image": "fondos/fallback-videojuegos.svg",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd2w1Q0t0dzZCaWsxU3BCeXZkc0pRdF8yLV8yOW5XY3hqYV9GemxqOGNVLWN0bm1rN0JfQjdrbUdJNjdxQS1tSWJJZzFyQ1ZvOUpDejZCbzloVEZ3WnJHSEdxU2czLTJ6aW9TVGhxS2l6UGJGQ1JDbk1xMmZzRkRPSmtKMXJRRURkTVlidEZlT3p2VXRCWnlvdVVleXZoUUpB?oc=5",
+      "medio": "Nintenderos",
       "viral": 0.242
     },
     {
-      "id": "n-5665371f432",
-      "sec": "estrenos",
-      "genero": "accion",
-      "slot": 0,
-      "titulo": "Voltron lanza su primer avance lleno de acción y ya sabemos cuándo podremos verla",
-      "entradilla": "Voltron lanza su primer avance lleno de acción y ya sabemos cuándo podremos verla TierraGamer",
-      "cuerpo": [
-        "Voltron lanza su primer avance lleno de acción y ya sabemos cuándo podremos verla TierraGamer"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T15:48:57+00:00",
-      "image": "imagenes/portada-jojo.jpg",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHA3ZUU2WUN3dG5UOVdycHhVNXFWVDkyWmhJb2UyaER3X1VpTnY3VnRtZjVBTFI5X28wanhRZ1dGLTZIbHNYMFI3Wkh5dHdBMjVHZkNKaDhkUEJteGQtbl80NDlQampMUl9idURGQUtwajZFc1lMRjZ0TDZiYW1rNVdhMUJsUjBSZmFENW5fV1BpMklCV0lIRDVXZGtBYTM4dFpQeUF1QlJsOThvUEd6N0ZXbGgxMENlV2NaSQ?oc=5",
-      "medio": "TierraGamer",
-      "viral": 0.2935
-    },
-    {
-      "id": "n-31fa8b7e7d8",
-      "sec": "series",
-      "genero": "fantasia",
-      "slot": 0,
-      "titulo": "The Laid-Off Cheat-Granting Mage episodio 10: fecha y horario | #Anime #Fantasía #Guía",
-      "entradilla": "The Laid-Off Cheat-Granting Mage episodio 10: fecha y horario | #Anime #Fantasía #Guía MultiAnime.com.mx",
-      "cuerpo": [
-        "The Laid-Off Cheat-Granting Mage episodio 10: fecha y horario | #Anime #Fantasía #Guía MultiAnime.com.mx"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T15:42:56+00:00",
-      "image": "imagenes/portada-re-zero.jpg",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjdQZTlNVnBOREduYnluSi0td055NzdTem5jSWdWdXR2NXNpRUJZWG9aa1hTRW1ZZF83RWl2QTBYQUl1ZDhfaWpvYTlTWnBCNVJ4U0NLX3BGUkJfa085V19VMmFsY1FURjNjUlV4UnR1cDZvbjNveHZlY0pUWGdydGNUOE5JbFJGSldBMFNCLW5BNXQ3SVVR?oc=5",
-      "medio": "MultiAnime.com.mx",
-      "viral": 0.242
-    },
-    {
-      "id": "n-830dd515178",
-      "sec": "series",
-      "genero": "romance",
-      "slot": 0,
-      "titulo": "The Cold Sato-san episodio 10: fecha y horario de emisión en Japón | #Anime #Romance #Guía",
-      "entradilla": "The Cold Sato-san episodio 10: fecha y horario de emisión en Japón | #Anime #Romance #Guía MultiAnime.com.mx",
-      "cuerpo": [
-        "The Cold Sato-san episodio 10: fecha y horario de emisión en Japón | #Anime #Romance #Guía MultiAnime.com.mx"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T15:40:54+00:00",
-      "image": "imagenes/portada-oshi-no-ko.jpg",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWEhVcGYwZVBiQjl3bTNEWE1FTUg1Y2NFY19UeURmQlg0UlF6LTByamFlams4TTVNN2twQmdkRXdwRWxPMFA1dkJKclMxdDMycFhNb3J2MDB3bEtselFibnMzNzFEajduODlYUkNxTHpDRGktMGxLN2dFUlFGVWlpNXdGYzFrY1FnZHBV?oc=5",
-      "medio": "MultiAnime.com.mx",
-      "viral": 0.242
-    },
-    {
-      "id": "n-88ce0013523",
-      "sec": "estrenos",
-      "genero": "mecha",
-      "slot": 0,
-      "titulo": "Primer tráiler y fecha de estreno de ‘Voltron’, la película de Henry Cavill basada en el heredero de ‘Mazinger",
-      "entradilla": "Primer tráiler y fecha de estreno de ‘Voltron’, la película de Henry Cavill basada en el heredero de ‘Mazinger Diario AS",
-      "cuerpo": [
-        "Primer tráiler y fecha de estreno de ‘Voltron’, la película de Henry Cavill basada en el heredero de ‘Mazinger Diario AS"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T15:00:04+00:00",
-      "image": "fondos/fallback-estrenos.svg",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNU2xWaVY0LUVqR2pnM0c4Qm1vT05VR3hzLVZCWW9QZVZXUVNDZ3VyMDlmWmtCQlBaNmFlSU10RkJqSUttOWlPeklFUXBHWlZXZWRZak9QWVI4Mi1lblBrN0ZfVnFTbTNpZ0w2MDFuM2lJcUFyWTBCUWNmNGtFX1BUUXNXZE5tVndkX2VOQ0VrX0s0SGhBbUpleFZCNE5ad1lMV0lsRi1Ec2dzcFR4RGJKWjN4WVNwQXlCRElaUWRueFFxOVJoMlJibWdyMS1KaEhnSEhjNGx0TDhtSEZ2NnFmTWdXdDNnQdIB-gFBVV95cUxPVXNDZWE3SFpNTWVzMFU5NnQtSUhRRkJqaFp6em4ycG5LZlRoY0stNUJBQmVDMEJYWTljSTFTUHNQTFdmR1ZXYXM3SHA0amlfRVc3dXFGcXNZSE43M0lPSEpjRlN0bWtYTFg5cF9LcU9FbFNjQXUtSkVNM0docHNHR0F1VFpvT3EyZGt2VEZKbzRrVXdSQVNpdXZzdHhXV2hROXNIR2VlMElsWG1Gbl9kcGxET1BWMExYeUhVd05uR2p6S09aVHFUZlpEblZ5NzBJbjNRTFIyNWxiQ0lUQk1FbU9WNVlxeEREMmtrb0QyRlhtb1RkWTk1ODln?oc=5",
-      "medio": "Diario AS",
-      "viral": 0.3963
-    },
-    {
-      "id": "n-45a28c0a676",
-      "sec": "estrenos",
-      "genero": "shojo",
-      "slot": 0,
-      "titulo": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru tendrá adaptación al anime",
-      "entradilla": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru tendrá adaptación al anime Crunchyroll",
-      "cuerpo": [
-        "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru tendrá adaptación al anime Crunchyroll"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T14:20:00+00:00",
-      "image": "imagenes/portada-attack-on-titan.jpg",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX2ZGYjcwdVhYR0MzNUhNQzU3MGxFMFBfNTRSUjFZYnFITFVaMHNfS0x1ZHBWOUllaDItNUxoa0pPLU5kS1hlaXZ4TlhYWUZkcE04cmJCWXVzbkRyNjBDdXIxaGV6OFZWQ3IxdF9SMGlUd1IzZTRXM05LdG5UQXRGa0JIaFJZenUxSU8yQzRQbkF4U0JJQzRxemF4NzdSNU9DbzZVSnJiZjhRdi00OURON3ZDOUFzTWwyWm45WGt3c2x4VE1lZjlDdkI5OA?oc=5",
-      "medio": "Crunchyroll",
-      "viral": 0.2935
-    },
-    {
-      "id": "n-e9197c497ec",
-      "sec": "series",
-      "genero": "mecha",
-      "slot": 0,
-      "titulo": "Henry Cavill se pasa al anime de robots gigantes: 'Voltron' estrena el tráiler de su 'live action' para Amazon",
-      "entradilla": "Henry Cavill se pasa al anime de robots gigantes: 'Voltron' estrena el tráiler de su 'live action' para Amazon 20 Minutos",
-      "cuerpo": [
-        "Henry Cavill se pasa al anime de robots gigantes: 'Voltron' estrena el tráiler de su 'live action' para Amazon 20 Minutos"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T14:06:56+00:00",
-      "image": "imagenes/portada-my-hero-academia.jpg",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMURZY0VrNGhnR29nU3JEdXJtV2xabHQ2QWFIMHlJc0VHVGtLaUNxQXNWajBiTUw4X21PTmlJVFpoOFpGbS1tYUp2WFpDeFFwTkNyamVuaEFPNzZNRXZrcFpJaEhzWWdJcXZVSEpaOUMzMmd1TFY5ZmxzT040U083c2ZvdG1udXdrTjV6YmRIcWNWOXhzZUZUeVB3STB3QndwcERubmhNYnZJUFlUb3JObnJGMlIwOVROQjQ5Q3lJR2ZuSEU1em9QUnp4bjc?oc=5",
-      "medio": "20 Minutos",
-      "viral": 0.242
-    },
-    {
-      "id": "n-640ef5cf4da",
+      "id": "n-fe1754cd852",
       "sec": "comunidad",
       "genero": "terror",
       "slot": 0,
-      "titulo": "Este clásico de culto de terror regresa después de 17 años: 'Umineko' tiene un nuevo anime en marcha, y viene con preguntas gigantescas",
-      "entradilla": "Este clásico de culto de terror regresa después de 17 años: 'Umineko' tiene un nuevo anime en marcha, y viene con preguntas gigantescas Espinof",
+      "titulo": "Los mejores animes de terror que existen en la actualidad",
+      "entradilla": "Los mejores animes de terror que existen en la actualidad Atomix",
       "cuerpo": [
-        "Este clásico de culto de terror regresa después de 17 años: 'Umineko' tiene un nuevo anime en marcha, y viene con preguntas gigantescas Espinof"
+        "Los mejores animes de terror que existen en la actualidad Atomix"
       ],
       "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T14:00:24+00:00",
-      "image": "imagenes/portada-blue-lock.jpg",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdG84NUk1WVlVNEJfTXNxMV9oaW0tNzA0WERGa1JLWHhITFpmTmU0eGc3bXBHLUJKQWd0OGFwS3BTS19tYTEtdERDTzQ3RDBhTDZaZ1dfNHQzVnl6SHFPYjkybDVWVlFuYjlUUm5jTmwyUExfa2ZYQ2k4R1lUYmpTLWtrSFlRWllSVWR5RnZ2S3AwM0NlVnczNkdjTUlXcXhGS1ZmcTZLRGl0aE1RWUY4Zmtxbko5dDA0MHpQX3FFd0hROE9tWUdlQW53WG5NaUJhbkJiczhua9IB3AFBVV95cUxOZ04wZktkMVQxRHNTMG5WRTUwaGdIQ0RPcndqUzdVTkpaRjRNS1VPbjlTSDJmYlYzbGxCQVNNbmZKekE2VUVaWEk3Yy1nclNIYVZoYl8yNlIzcU84RXk5YUZHalNwUXowLW1KdFdVQmFCNUxKTElkVkZQNmV6ZTlPbkowMVNEeFJ3R3N3SHI5NmN3bkVXM3A5b1JSVndwdVhqbTBsNzNzbzNwaW5yNXQ4c2ZId3ZDVnVmcWp1MzA3azdCbDlVNVRWcXNhSXZFRzVBeDBmVFpoOWJPUTVw?oc=5",
-      "medio": "Espinof",
-      "viral": 0.242
-    },
-    {
-      "id": "n-f6fccc6e4a7",
-      "sec": "manga",
-      "genero": "accion",
-      "slot": 0,
-      "titulo": "No solo The One Piece y One Punch Man: los 10 animes de invierno 2027 que van a dominar los próximos meses",
-      "entradilla": "No solo The One Piece y One Punch Man: los 10 animes de invierno 2027 que van a dominar los próximos meses Areajugones",
-      "cuerpo": [
-        "No solo The One Piece y One Punch Man: los 10 animes de invierno 2027 que van a dominar los próximos meses Areajugones"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T11:37:32+00:00",
-      "image": "imagenes/n-f6fccc6e4a7.jpg",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0taS2tkOFNqZm9Bb0VfVzRfUDlaR0ZDRGRWcG5WMENjenc1a3JpREtsN0p5UFFqaVZxTjdwY3FLX2s5cVJfZ29JQWIyNnRQeDRWV0RQS0R4bjJTSU1wTGlwaXlpNjBMSC0xRXNJbUxTRE9nNmZTdENZUDJVT1V0V1dNc200WnFuRDg5R0VJbTdNdVVLM2x4QVFGNVJGeld0UHlBNEVRdjJzSTlObUtRMlZCa3VMRTlPYmlDd0hGbnptNWFJZkt3OW9rY04yVk9nbG00aHV2SlPSAd4BQVVfeXFMTzdLeG1VR2N3eExTUjdFNDdUOUdvYjJ5Ul92M3EwYWJCT1pGODN3Q3RZMjdmUkc1MWNTTkstTmFqdHdyaHczUmNwNUhaY0M5S05fZTZVcXJ0WjFqSHRia2hUQlpjVXBzUnBxNl84Q0ZoVmRiRXdjaENXNXFzVDFjV0ktcUU4Vl9Ddm11TDVUemFLeXBaaUlpYTBtWmtueUNGSVd6dzlDQ0F4NUpLVlZzcU9abkFNOEd2NERKLW1rZl9seURvZ2xfU0puX2Vpc3FVRU9neFJkT2l1eVZhMGNR?oc=5",
-      "medio": "Areajugones",
-      "viral": 0.242
-    },
-    {
-      "id": "n-5bfc803d5ff",
-      "sec": "manga",
-      "genero": "shojo",
-      "slot": 0,
-      "titulo": "Miracle Girls Manga Creator Nami Akimoto Dies at 58",
-      "entradilla": "Akimoto's numerous other shōjo, josei titles include Ultra Cute , Miyo",
-      "cuerpo": [
-        "Akimoto's numerous other shōjo, josei titles include Ultra Cute , Miyo"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T11:05:55-05:00",
-      "image": "imagenes/n-5bfc803d5ff.jpg",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/miracle-girls-manga-creator-nami-akimoto-dies-at-58/.244369",
-      "medio": "animenewsnetwork.com",
-      "viral": 0.242
-    },
-    {
-      "id": "n-ffb848ff9a0",
-      "sec": "series",
-      "genero": "shonen",
-      "slot": 0,
-      "titulo": "Marriage Toxin Season 2's Main Video Unveils More Cast, Theme Songs, January 5 Debut",
-      "entradilla": "Sayumi Suzushiro, Riko Akechi, Katsuyuki Konishi, more join cast",
-      "cuerpo": [
-        "Sayumi Suzushiro, Riko Akechi, Katsuyuki Konishi, more join cast"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T10:34:13-05:00",
-      "image": "imagenes/n-ffb848ff9a0.jpg",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368",
-      "medio": "animenewsnetwork.com",
-      "viral": 0.242
-    },
-    {
-      "id": "n-101508fcf41",
-      "sec": "series",
-      "genero": "shojo",
-      "slot": 0,
-      "titulo": "Koe ga Dasenai Shōjo tendrá anime de TV y nueva miniserie",
-      "entradilla": "Koe ga Dasenai Shōjo tendrá anime de TV y nueva miniserie Anmo Sugoi",
-      "cuerpo": [
-        "Koe ga Dasenai Shōjo tendrá anime de TV y nueva miniserie Anmo Sugoi"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T10:29:01+00:00",
+      "fecha": "2026-10-19T07:00:00+00:00",
       "image": "imagenes/portada-frieren.jpg",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FUEpJeWRxMThBRUtKZ1lJQnNnUzlzdmY4NEFoZlcxeWY0QmE5T1Q5TXV1YWk3Zy1IQWRoME5PNFFfdXNPNE9qUU1WUHZVSml3ZkdKcmk1ZjVWTkVES2FyTFZ3aDI5TnowVG9qU01NZw?oc=5",
-      "medio": "Anmo Sugoi",
-      "viral": 0.242
-    },
-    {
-      "id": "n-1cb5e25fb7e",
-      "sec": "estrenos",
-      "genero": "comedia",
-      "slot": 0,
-      "titulo": "La temporada 2 de 'Sakamoto Days' toma notas de 'Kimetsu no Yaiba'. El exitoso anime de Netflix da un paso decisivo para corregir sus peores errores",
-      "entradilla": "A la primera temporada de 'Sakamoto Days' le cayeron palos por todas partes. Porque, aunque consiguió convertirse en el mejor estreno de un anime de la historia de Netflix, el acabado visual desencant ...",
-      "cuerpo": [
-        "A la primera temporada de 'Sakamoto Days' le cayeron palos por todas partes. Porque, aunque consiguió convertirse en el mejor estreno de un anime de la historia de Netflix, el acabado visual desencant ..."
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T10:15:00+00:00",
-      "image": "imagenes/portada-demon-slayer.jpg",
-      "link": "https://www.msn.com/es-xl/noticias/otras/la-temporada-2-de-sakamoto-days-toma-notas-de-kimetsu-no-yaiba-el-exitoso-anime-de-netflix-da-un-paso-decisivo-para-corregir-sus-peores-errores/ar-AA2iDVpB",
-      "medio": "Espinof on MSN",
-      "viral": 0.4382
-    },
-    {
-      "id": "n-d3786e1f9fe",
-      "sec": "estrenos",
-      "genero": "accion",
-      "slot": 0,
-      "titulo": "La temporada 2 de 'Sakamoto Days' toma notas de 'Kimetsu no Yaiba'. El exitoso anime de Netflix da un paso decisivo para corregir sus peores errores",
-      "entradilla": "A la primera temporada de 'Sakamoto Days' le cayeron palos por todas partes. Porque, aunque consiguió convertirse en el mejor estreno de un anime de la historia de Netflix, el acabado visual desencant ...",
-      "cuerpo": [
-        "A la primera temporada de 'Sakamoto Days' le cayeron palos por todas partes. Porque, aunque consiguió convertirse en el mejor estreno de un anime de la historia de Netflix, el acabado visual desencant ..."
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T10:00:30+00:00",
-      "image": "imagenes/n-d3786e1f9fe.jpg",
-      "link": "https://www.msn.com/es-xl/entretenimiento/anime/la-temporada-2-de-sakamoto-days-toma-notas-de-kimetsu-no-yaiba-el-exitoso-anime-de-netflix-da-un-paso-decisivo-para-corregir-sus-peores-errores/ar-AA2iDVpB",
-      "medio": "Espinof on MSN",
-      "viral": 0.4382
-    },
-    {
-      "id": "n-5c4ff2d1dd5",
-      "sec": "series",
-      "genero": "accion",
-      "slot": 0,
-      "titulo": "El nuevo 'One Piece' de Netflix quiere facilitar la entrada a una saga con más de mil episodios",
-      "entradilla": "El nuevo 'One Piece' de Netflix quiere facilitar la entrada a una saga con más de mil episodios ActualTV",
-      "cuerpo": [
-        "El nuevo 'One Piece' de Netflix quiere facilitar la entrada a una saga con más de mil episodios ActualTV"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T09:22:23+00:00",
-      "image": "imagenes/n-5c4ff2d1dd5.jpg",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LYS1nRmdqbWN5dTBBVGZNRXZuMGhBazc0RUh6aVhMMEJ0WTJuejNnaURHaGhMWnRidXNxUzNmZWYwLTcxVHo5TlpoSTNRcF8zTzluZUNOVkMxX1BVZUZpZmFwVXVQSGtvWUk0ODVn?oc=5",
-      "medio": "ActualTV",
-      "viral": 0.2935
-    },
-    {
-      "id": "n-0e4552469c9",
-      "sec": "peliculas",
-      "genero": "fantasia",
-      "slot": 0,
-      "titulo": "30th 'Meitantei Conan' Movie 'Futari no Meitantei (Sherlock)' Announced for 2027",
-      "entradilla": "The official movie website of the Meitantei Conan (Detective Conan) anime series announced Wednesday that the 30th movie, Futari no Meitantei (Sherlock) (Two Great Detectives (Sherlock)) will open in theaters on April 16, 2027. The website also…",
-      "cuerpo": [
-        "The official movie website of the Meitantei Conan (Detective Conan) anime series announced Wednesday that the 30th movie, Futari no Meitantei (Sherlock) (Two Great Detectives (Sherlock)) will open in theaters on April 16, 2027. The website also…"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T08:45:44-08:00",
-      "image": "imagenes/n-0e4552469c9.jpg",
-      "link": "https://myanimelist.net/news/75006571?_location=rss",
-      "medio": "myanimelist.net",
-      "viral": 0.242
-    },
-    {
-      "id": "n-1482ae2c201",
-      "sec": "manga",
-      "genero": "isekai",
-      "slot": 0,
-      "titulo": "'Marriagetoxin 2nd Season' Reveals Additional Cast, Theme Songs, First Promo",
-      "entradilla": "The official website for the television anime adaptation of Joumyaku and Mizuki Yoda's Marriagetoxin manga revealed additional cast, the theme songs, and first promotional video for the second season on Wednesday. The anime series will premiere on…",
-      "cuerpo": [
-        "The official website for the television anime adaptation of Joumyaku and Mizuki Yoda's Marriagetoxin manga revealed additional cast, the theme songs, and first promotional video for the second season on Wednesday. The anime series will premiere on…"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T07:54:25-08:00",
-      "image": "imagenes/n-1482ae2c201.jpg",
-      "link": "https://myanimelist.net/news/75006385?_location=rss",
-      "medio": "myanimelist.net",
-      "viral": 0.242
-    },
-    {
-      "id": "n-5d423a094e0",
-      "sec": "videojuegos",
-      "genero": "shojo",
-      "slot": 0,
-      "titulo": "Level-5 Announces Professor Layton to Tsukiyomi no Kaguyahime Game Set in Japan",
-      "entradilla": "Level-5 CEO Akihiro Hino wants to create new trilogy starting with New World of Steam game",
-      "cuerpo": [
-        "Level-5 CEO Akihiro Hino wants to create new trilogy starting with New World of Steam game"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T07:42:52-05:00",
-      "image": "imagenes/n-5d423a094e0.jpg",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/level-5-announces-professor-layton-to-tsukiyomi-no-kaguyahime-game-set-in-japan/.244364",
-      "medio": "animenewsnetwork.com",
-      "viral": 0.242
-    },
-    {
-      "id": "n-c7e78a92693",
-      "sec": "manga",
-      "genero": "romance",
-      "slot": 0,
-      "titulo": "Sato Kanae's Romance Manga Make It an Eternity Gets TV Anime",
-      "entradilla": "Series featuring shut-in girl, male hosts ran from 2011-2024",
-      "cuerpo": [
-        "Series featuring shut-in girl, male hosts ran from 2011-2024"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T06:39:05-05:00",
-      "image": "imagenes/n-c7e78a92693.jpg",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/sato-kanae-romance-manga-make-it-an-eternity-gets-tv-anime/.244363",
-      "medio": "animenewsnetwork.com",
-      "viral": 0.242
-    },
-    {
-      "id": "n-15418a8eea0",
-      "sec": "series",
-      "genero": "mecha",
-      "slot": 0,
-      "titulo": "One-Punch Man Season 3's Part 2 Reveals 2nd Video, More Cast, January 9 Debut",
-      "entradilla": "Yōko Hikasa, Mitsuo Iwata join cast",
-      "cuerpo": [
-        "Yōko Hikasa, Mitsuo Iwata join cast"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T06:12:04-05:00",
-      "image": "imagenes/n-15418a8eea0.jpg",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362",
-      "medio": "animenewsnetwork.com",
-      "viral": 0.242
-    },
-    {
-      "id": "n-e91b8c98465",
-      "sec": "manga",
-      "genero": "comedia",
-      "slot": 0,
-      "titulo": "A girl who can't speak thinks 'she is too kind' Manga Gets TV Anime",
-      "entradilla": "Ichi Yamura's 2019-24 comedy of mute girl, classmate who can read minds",
-      "cuerpo": [
-        "Ichi Yamura's 2019-24 comedy of mute girl, classmate who can read minds"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T05:14:40-05:00",
-      "image": "imagenes/n-e91b8c98465.jpg",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/a-girl-who-cant-speak-thinks-she-is-too-kind-manga-gets-tv-anime/.244361",
-      "medio": "animenewsnetwork.com",
-      "viral": 0.242
-    },
-    {
-      "id": "n-42011df4dff",
-      "sec": "estrenos",
-      "genero": "shonen",
-      "slot": 0,
-      "titulo": "Major Shonen Jump Anime Confirms Season 2 Return With New Trailer – Watch",
-      "entradilla": "A major breakout anime hit from Shueisha’s Shonen Jump library is coming back for a second season next year, and a new trailer is helping to show off even more of it in action. The anime adaptation ...",
-      "cuerpo": [
-        "A major breakout anime hit from Shueisha’s Shonen Jump library is coming back for a second season next year, and a new trailer is helping to show off even more of it in action. The anime adaptation ..."
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T02:48:00+00:00",
-      "image": "imagenes/n-42011df4dff.jpg",
-      "link": "https://comicbook.com/anime/news/major-shonen-jump-anime-confirms-season-2-return-with-new-trailer-watch/",
-      "medio": "ComicBook.com",
-      "viral": 0.2935
-    },
-    {
-      "id": "n-a040bb7878d",
-      "sec": "manga",
-      "genero": "accion",
-      "slot": 0,
-      "titulo": "Historie Manga Gets 2 New Chapters",
-      "entradilla": "Series entered hiatus in 2022",
-      "cuerpo": [
-        "Series entered hiatus in 2022"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T02:46:39-05:00",
-      "image": "imagenes/n-a040bb7878d.jpg",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/historie-manga-gets-2-new-chapters/.244303",
-      "medio": "animenewsnetwork.com",
-      "viral": 0.242
-    },
-    {
-      "id": "n-6d1450c8278",
-      "sec": "manga",
-      "genero": "comedia",
-      "slot": 0,
-      "titulo": "Web Manga 'Eikyuu Shimei Onegaishimasu!' Gets TV Anime in 2027",
-      "entradilla": "Distribution company Toei Video announced a television anime adaptation of Sato Kanae's Eikyuu Shimei Onegaishimasu! (Make It an Eternity) web manga on Tuesday, revealing a commemorative illustration drawn by the original creator (pictured) and an…",
-      "cuerpo": [
-        "Distribution company Toei Video announced a television anime adaptation of Sato Kanae's Eikyuu Shimei Onegaishimasu! (Make It an Eternity) web manga on Tuesday, revealing a commemorative illustration drawn by the original creator (pictured) and an…"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T02:18:29-08:00",
-      "image": "imagenes/n-6d1450c8278.jpg",
-      "link": "https://myanimelist.net/news/75005357?_location=rss",
-      "medio": "myanimelist.net",
-      "viral": 0.242
-    },
-    {
-      "id": "n-0f84bd71852",
-      "sec": "manga",
-      "genero": "shojo",
-      "slot": 0,
-      "titulo": "'One Punch Man Season 3 Part 2' Reveals Additional Cast, Theme Songs, Second Promo",
-      "entradilla": "The official website of the television anime adaptation of ONE and Yusuke Murata's One Punch-Man (One-Punch Man) manga revealed additional cast pair, theme songs, a key visual (pictured), and the second promotional video for the second part of third…",
-      "cuerpo": [
-        "The official website of the television anime adaptation of ONE and Yusuke Murata's One Punch-Man (One-Punch Man) manga revealed additional cast pair, theme songs, a key visual (pictured), and the second promotional video for the second part of third…"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-12-01T02:14:54-08:00",
-      "image": "imagenes/n-0f84bd71852.jpg",
-      "link": "https://myanimelist.net/news/75005332?_location=rss",
-      "medio": "myanimelist.net",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVldHbkFoSTZpNEhodWtJWndub29qVDZnVUFaMVJFdm4xeVFYajZ0bXIydHVSTHd2NjlKcHpxVmNvb3JIZ2tNV0dmMl96UlA2UmEwSkJLUi1hdXB0WjZSY1RIVFgyUkpTQTJGSHZNekxBTC00T3V4dEJ1XzZnbmlkSg?oc=5",
+      "medio": "Atomix",
       "viral": 0.242
     },
     {
@@ -7172,6 +7189,23 @@
       "fecha": "2026-10-10T08:04:46+00:00",
       "image": "imagenes/portada-jojo.jpg",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Uem5OVkVLQ1ZuZDRPaWQ2R3JJcnU5c1NfRTdVbl9oUUl4dl9ETkljWXB2UU1BVG1TeGlROTB5ZTV4T0M4UGFnM2NtaHdkcVpoMkVfZG43c05XME1PaE9FT1UzZWdHV0pH?oc=5",
+      "medio": "IMDb",
+      "viral": 0.242
+    },
+    {
+      "id": "n-715de54e81b",
+      "sec": "comunidad",
+      "genero": "isekai",
+      "slot": 0,
+      "titulo": "5 Best Isekai Anime of the Last 10 Years That Killed Shonen, Ranked",
+      "entradilla": "5 Best Isekai Anime of the Last 10 Years That Killed Shonen, Ranked IMDb",
+      "cuerpo": [
+        "5 Best Isekai Anime of the Last 10 Years That Killed Shonen, Ranked IMDb"
+      ],
+      "autor": "Redacción AnimeChronicle",
+      "fecha": "2026-10-01T15:21:29+00:00",
+      "image": "imagenes/portada-dragon-ball.jpg",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UdVZmeFVwc1ZMNEpCXzF1YnhUZlV1SGlBT1VXYTRYc0Q4LUwzS2Z6dGstQzVncHJwaGNxNVpfZWJHRkh5RjdLYXNHaTZhMldxT2pGcmJwMTNIUmNCdGpybUk3clFRdw?oc=5",
       "medio": "IMDb",
       "viral": 0.242
     },
@@ -7193,54 +7227,20 @@
       "viral": 0.2935
     },
     {
-      "id": "n-5886ec81120",
+      "id": "n-95fddb52f60",
       "sec": "eventos",
       "genero": "comedia",
       "slot": 0,
       "titulo": "La Usina Cultural presenta un fin de semana lleno de animé, juegos de rol, humor sinfónico y belleza",
-      "entradilla": "La Usina Cultural presenta un fin de semana lleno de animé, juegos de rol, humor sinfónico y belleza Culturasalta.gov.ar.",
+      "entradilla": "La Usina Cultural presenta un fin de semana lleno de animé, juegos de rol, humor sinfónico y belleza culturasalta.gov.ar",
       "cuerpo": [
-        "La Usina Cultural presenta un fin de semana lleno de animé, juegos de rol, humor sinfónico y belleza Culturasalta.gov.ar."
+        "La Usina Cultural presenta un fin de semana lleno de animé, juegos de rol, humor sinfónico y belleza culturasalta.gov.ar"
       ],
       "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-08-16T07:00:00+00:00",
+      "fecha": "2026-08-15T07:00:00+00:00",
       "image": "imagenes/portada-kill-la-kill.jpg",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWFVDRENuZnJDeS1VSE83ZmlDWUdOTUs5QTVnUnE0QXhadVBwMDc2NlVKUy1xWDVkVlpHaEhvY1lXMG56R296SmFnVnprb2wxTlY3UnNQZV9MT1BoNUd2VTlRYjhBNGlvNS1hU1RjVjhmVHBuYURvVDRfNlIySk5QSW1kVFF1WnVLSUlvRE44VC1HYlQ0MGZVQWNzalRiV2YwdWFtTFBGOFdQM2w1NnJ0TU96UzlsQ1dxRTl3eVV6dHl3NVhaazVrRE9RSVNRRk9JSnJRUnBNdlNTcHBxeXc?oc=5",
-      "medio": "Culturasalta.gov.ar.",
-      "viral": 0.242
-    },
-    {
-      "id": "n-c0de6a5d603",
-      "sec": "videojuegos",
-      "genero": "mecha",
-      "slot": 0,
-      "titulo": "ANÁLISIS – 70s-style Robot Anime Geppy-X",
-      "entradilla": "ANÁLISIS – 70s-style Robot Anime Geppy-X Crunchyroll",
-      "cuerpo": [
-        "ANÁLISIS – 70s-style Robot Anime Geppy-X Crunchyroll"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-08-09T07:00:00+00:00",
-      "image": "imagenes/portada-berserk.jpg",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNUoxMGlmbi1zT0t4c3p2dXJxSXRhODZuNV9xcjd3ZTFxTlA2ZzEwTDBXTDhMb1VJdnFiOHltVWp3MnV5dnhnRHhtS2w0dTgweFA5MjM3N0pPUTVhSVVDSzhtNW1IdjFJY29yVEhpV3RIdW0wVjlqd1RjNTlmOWxxanNzWkJBZ2ltajQwd1dHVExNT0pmSGdrRXMwVQ?oc=5",
-      "medio": "Crunchyroll",
-      "viral": 0.242
-    },
-    {
-      "id": "n-48ee1a921a5",
-      "sec": "comunidad",
-      "genero": "isekai",
-      "slot": 0,
-      "titulo": "Every New Isekai Anime Of 2026",
-      "entradilla": "Every New Isekai Anime Of 2026 IMDb",
-      "cuerpo": [
-        "Every New Isekai Anime Of 2026 IMDb"
-      ],
-      "autor": "Redacción AnimeChronicle",
-      "fecha": "2026-08-09T03:44:59+00:00",
-      "image": "imagenes/portada-jujutsu-kaisen.jpg",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CZk5FVVJNVHVtSEVIeFp4QTJPeGZUWVFGYjBLeGl0RGpNd29tVTl2cFNlNi1fYndoalRUa2NyakR0bTZvcENQNFp3ZFpsQ0pReWUzVDdn?oc=5",
-      "medio": "IMDb",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaDFLOFNveWpnaHVQd0JHWW9pWmtXVVdTcEd2SjlkMTd5ZUJtX0p3QmdrT0dVdXQ3NVpEeTNvZ1ZycGlad2cwSGtzQ3FYUU5JTXgwLTNTY3F0VHUxRzZRYk5Pd3dZY25BUGFWTE9zWFpTUk5nV1Y4ckRNNUJTNzdXQTlxczR3cEZuQVdKSGRkRlo4UHV4ZXdYdjlkVzZneVFlTmJyaGk1WXNHSVo5SmhTOE1rTHBVZFYyLTdzaXM3T0NIYUZuc1RLNDkzbHkycWtkRlR1dWJtbEJJTWdCeXc?oc=5",
+      "medio": "culturasalta.gov.ar",
       "viral": 0.242
     },
     {
@@ -7347,39 +7347,32 @@
     }
   ],
   "top": [
+    "n-2d18eaabd90",
     "n-b0aa321a51b",
+    "n-684e02ab528",
+    "n-b900fd5fdb2",
+    "n-da19fa5281f",
+    "n-2d0fcbfa1fc",
     "n-fab0c6bd2ed",
     "n-5f8fd870a12",
     "n-a85b39a8e50",
-    "n-053985e2d37",
-    "n-aea07916106",
-    "n-529fa87f435",
-    "n-887d6978cb1",
-    "n-bd4e23881a0",
-    "n-6ae51e0a103"
+    "n-053985e2d37"
   ],
   "tendencias": {
     "es": [
       {
         "nombre": "Demon Slayer",
-        "noticias": 3,
+        "noticias": 1,
         "titulo": "La temporada 2 de 'Sakamoto Days' toma notas de 'Kimetsu no Yaiba'. El exitoso anime de Netflix da un paso decisivo para corregir sus peores errores",
         "image": "imagenes/portada-demon-slayer.jpg",
         "url": "https://mcad76.github.io/AnimeChronicle/noticias/la-temporada-2-de-sakamoto-days-toma-notas-de-kimetsu-no-y-n-fb10a12e6c6.html"
       },
       {
         "nombre": "One Punch Man",
-        "noticias": 2,
+        "noticias": 1,
         "titulo": "One Punch Man se sigue viendo horrible: el nuevo tráiler de la temporada 3 decepciona a los fans",
         "image": "imagenes/n-1182ec26756.jpg",
         "url": "https://mcad76.github.io/AnimeChronicle/noticias/one-punch-man-se-sigue-viendo-horrible-el-nuevo-tr-iler-de-n-1182ec26756.html"
-      },
-      {
-        "nombre": "One Piece",
-        "noticias": 1,
-        "titulo": "No solo The One Piece y One Punch Man: los 10 animes de invierno 2027 que van a dominar los próximos meses",
-        "image": "imagenes/n-f6fccc6e4a7.jpg",
-        "url": "https://mcad76.github.io/AnimeChronicle/noticias/no-solo-the-one-piece-y-one-punch-man-los-10-animes-de-inv-n-f6fccc6e4a7.html"
       },
       {
         "nombre": "Attack on Titan",
@@ -7403,6 +7396,13 @@
         "url": "https://mcad76.github.io/AnimeChronicle/noticias/patlabor-ezy-revela-tr-iler-de-file-3-y-fija-su-estreno-pa-n-529fa87f435.html"
       },
       {
+        "nombre": "Black Night Parade tendrá anime…",
+        "noticias": 1,
+        "titulo": "Black Night Parade tendrá anime en 2027: primer tráiler de la comedia navideña de Hikaru Nakamura | #Anime #BlackNightParade #Anime2027",
+        "image": "imagenes/portada-steins-gate.jpg",
+        "url": "https://mcad76.github.io/AnimeChronicle/noticias/black-night-parade-tendr-anime-en-2027-primer-tr-iler-de-l-n-d5a7ddbf3f1.html"
+      },
+      {
         "nombre": "Yamishibai temporada 18: cuándo…",
         "noticias": 1,
         "titulo": "Yamishibai temporada 18: cuándo se estrena en Japón y cuándo llega su juego gratis a Steam | #Anime #Yamishibai #Horror",
@@ -7420,24 +7420,38 @@
     "mundo": [
       {
         "nombre": "One Piece",
-        "noticias": 17,
+        "noticias": 15,
         "titulo": "One Piece Tops Weekly Shonen Jump's Latest Sales Ranking",
-        "image": "imagenes/n-542ca13a562.jpg",
-        "url": "https://mcad76.github.io/AnimeChronicle/noticias/one-piece-tops-weekly-shonen-jump-s-latest-sales-ranking-n-542ca13a562.html"
-      },
-      {
-        "nombre": "One Punch Man",
-        "noticias": 8,
-        "titulo": "One Punch Man temporada 3 parte 2: fecha de estreno y tráiler",
-        "image": "fondos/fallback-estrenos.svg",
-        "url": "https://mcad76.github.io/AnimeChronicle/noticias/one-punch-man-temporada-3-parte-2-fecha-de-estreno-y-tr-il-n-c481624de82.html"
+        "image": "imagenes/n-1e64802dccb.jpg",
+        "url": "https://mcad76.github.io/AnimeChronicle/noticias/one-piece-tops-weekly-shonen-jump-s-latest-sales-ranking-n-1e64802dccb.html"
       },
       {
         "nombre": "Dragon Ball",
+        "noticias": 7,
+        "titulo": "'Dragon Ball' muestra la próxima transformación de Freezer en el anime y desata el poder del gran villano de Goku",
+        "image": "imagenes/n-6a6dd1626aa.jpg",
+        "url": "https://mcad76.github.io/AnimeChronicle/noticias/dragon-ball-muestra-la-pr-xima-transformaci-n-de-freezer-e-n-6a6dd1626aa.html"
+      },
+      {
+        "nombre": "Black Clover",
         "noticias": 6,
-        "titulo": "7 Best Berserker Transformations In Shonen Anime",
-        "image": "imagenes/n-3472ed43c42.jpg",
-        "url": "https://mcad76.github.io/AnimeChronicle/noticias/7-best-berserker-transformations-in-shonen-anime-n-3472ed43c42.html"
+        "titulo": "Los capitanes contra Lucifero: fecha de estreno, hora y link para ver el Episodio 11 de “Black Clover” - Temporada 2",
+        "image": "imagenes/n-2d18eaabd90.jpg",
+        "url": "https://mcad76.github.io/AnimeChronicle/noticias/los-capitanes-contra-lucifero-fecha-de-estreno-hora-y-link-n-2d18eaabd90.html"
+      },
+      {
+        "nombre": "Gundam",
+        "noticias": 6,
+        "titulo": "Mobile Suit GUNDAM Seed Freedom Zero Official Trailer Confirms Golden Age of Mecha",
+        "image": "imagenes/n-ad19e1acbb2.jpg",
+        "url": "https://mcad76.github.io/AnimeChronicle/noticias/mobile-suit-gundam-seed-freedom-zero-official-trailer-conf-n-ad19e1acbb2.html"
+      },
+      {
+        "nombre": "One Punch Man",
+        "noticias": 5,
+        "titulo": "One Punch Man temporada 3 parte 2: fecha de estreno y tráiler",
+        "image": "fondos/fallback-estrenos.svg",
+        "url": "https://mcad76.github.io/AnimeChronicle/noticias/one-punch-man-temporada-3-parte-2-fecha-de-estreno-y-tr-il-n-c481624de82.html"
       },
       {
         "nombre": "Attack on Titan",
@@ -7447,20 +7461,6 @@
         "url": "https://mcad76.github.io/AnimeChronicle/noticias/el-autor-de-takopi-no-genzai-estrenar-una-pel-cula-de-anim-n-0deacbdcbc6.html"
       },
       {
-        "nombre": "Gundam",
-        "noticias": 5,
-        "titulo": "Mobile Suit GUNDAM Seed Freedom Zero Official Trailer Confirms Golden Age of Mecha",
-        "image": "imagenes/n-ad19e1acbb2.jpg",
-        "url": "https://mcad76.github.io/AnimeChronicle/noticias/mobile-suit-gundam-seed-freedom-zero-official-trailer-conf-n-ad19e1acbb2.html"
-      },
-      {
-        "nombre": "Demon Slayer",
-        "noticias": 4,
-        "titulo": "La temporada 2 de 'Sakamoto Days' toma notas de 'Kimetsu no Yaiba'. El exitoso anime de Netflix da un paso decisivo para corregir sus peores errores",
-        "image": "imagenes/portada-demon-slayer.jpg",
-        "url": "https://mcad76.github.io/AnimeChronicle/noticias/la-temporada-2-de-sakamoto-days-toma-notas-de-kimetsu-no-y-n-fb10a12e6c6.html"
-      },
-      {
         "nombre": "Naruto / Boruto",
         "noticias": 4,
         "titulo": "Naruto’s sequel just proved every hater wrong with massive 2026 Shonen Jump record",
@@ -7468,11 +7468,11 @@
         "url": "https://mcad76.github.io/AnimeChronicle/noticias/naruto-s-sequel-just-proved-every-hater-wrong-with-massive-n-265556ff82e.html"
       },
       {
-        "nombre": "Black Clover",
-        "noticias": 4,
-        "titulo": "Black Clover temporada 2, capítulo 10: a qué hora sale el nuevo episodio, cómo y dónde verlo",
-        "image": "imagenes/n-9749e087e83.jpg",
-        "url": "https://mcad76.github.io/AnimeChronicle/noticias/black-clover-temporada-2-cap-tulo-10-a-qu-hora-sale-el-nue-n-9749e087e83.html"
+        "nombre": "Pokémon",
+        "noticias": 3,
+        "titulo": "The Legend of Zelda: Ocarina of Time Wins Best Art Direction at The Game Awards 2026",
+        "image": "imagenes/n-0c8fb409c53.jpg",
+        "url": "https://mcad76.github.io/AnimeChronicle/noticias/the-legend-of-zelda-ocarina-of-time-wins-best-art-directio-n-0c8fb409c53.html"
       }
     ]
   }
