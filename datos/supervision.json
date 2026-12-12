@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-11T09:11:48.738179+00:00",
+  "revisado": "2026-12-12T03:20:20.521767+00:00",
   "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-11T09:10:41.294496+00:00",
+  "actualizado": "2026-12-12T03:19:11.448276+00:00",
   "actualizacion_hoy": true,
   "noticias": 432,
   "con_imagen": 432,
@@ -13,13 +13,13 @@
   "paginas": 432,
   "enlaces": {
     "total": 432,
-    "fallidos": 56,
+    "fallidos": 22,
     "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/10-most-handsome-shojo-anime-male-leads-ranked-n-8457168bd70.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/7-classic-90s-anime-that-aged-like-milk-n-1e2c72a7175.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/anime-de-invierno-2027-fechas-de-estreno-plataformas-y-gu-n-90124fb50cc.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/anunciado-el-anime-de-houkago-no-idol-ni-wa-himitsu-ga-aru-n-f6b1c4cd848.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/c-mo-la-extra-a-traducci-n-de-gatos-samurai-prepar-el-cami-n-bab3e1f9dfb.html: HTTP 404"
+      "https://mcad76.github.io/AnimeChronicle/noticias/anime-de-kagurabachi-una-filtraci-n-le-pone-d-a-y-hora-al-n-5cab663f44a.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/biohazard-fragments-anthology-announced-for-2027-n-7548940c7dd.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/el-mejor-anime-de-netflix-con-puntuaci-n-casi-perfecta-se-n-b5356f46d66.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/el-universo-de-ataque-a-los-titanes-se-hace-realidad-en-un-n-d358ddecfc7.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/google-revela-cu-l-ha-sido-el-anime-m-s-buscado-de-2026-un-n-9b45fbb8e00.html: HTTP 404"
     ]
   },
   "reparaciones": [
@@ -27,7 +27,7 @@
   ],
   "fallos_reparacion": [],
   "errores": [
-    "56 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/10-most-handsome-shojo-anime-male-leads-ranked-n-8457168bd70.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/7-classic-90s-anime-that-aged-like-milk-n-1e2c72a7175.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/anime-de-invierno-2027-fechas-de-estreno-plataformas-y-gu-n-90124fb50cc.html: HTTP 404']"
+    "22 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/anime-de-kagurabachi-una-filtraci-n-le-pone-d-a-y-hora-al-n-5cab663f44a.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/biohazard-fragments-anthology-announced-for-2027-n-7548940c7dd.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/el-mejor-anime-de-netflix-con-puntuaci-n-casi-perfecta-se-n-b5356f46d66.html: HTTP 404']"
   ],
   "avisos": []
 }
