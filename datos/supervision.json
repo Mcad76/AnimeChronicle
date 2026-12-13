@@ -1,23 +1,33 @@
 {
-  "revisado": "2026-12-12T19:32:46.082314+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-13T08:34:29.907606+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-12T09:00:33.100322+00:00",
+  "actualizado": "2026-12-13T08:33:08.951443+00:00",
   "actualizacion_hoy": true,
-  "noticias": 432,
-  "con_imagen": 432,
+  "noticias": 431,
+  "con_imagen": 431,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 432,
+  "paginas": 431,
   "enlaces": {
-    "total": 432,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 431,
+    "fallidos": 24,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/10-best-crunchyroll-anime-of-the-last-10-years-ranked-n-ad01f12a005.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/10-moving-josei-anime-you-need-on-your-watchlist-n-b2fbe3793a8.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/2027-crayon-shin-chan-film-s-teaser-reveals-title-magical-n-a5d3cadeb26.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/3-biggest-shonen-anime-you-can-t-miss-in-winter-2027-n-332bca8ee38.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/6-best-shojo-anime-on-crunchyroll-better-than-sailor-moon-n-67443bd5ad5.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "24 de 431 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/10-best-crunchyroll-anime-of-the-last-10-years-ranked-n-ad01f12a005.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/10-moving-josei-anime-you-need-on-your-watchlist-n-b2fbe3793a8.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/2027-crayon-shin-chan-film-s-teaser-reveals-title-magical-n-a5d3cadeb26.html: HTTP 404']"
+  ],
   "avisos": []
 }
