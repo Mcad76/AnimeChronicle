@@ -1,25 +1,25 @@
 {
-  "revisado": "2026-12-13T08:34:29.907606+00:00",
+  "revisado": "2026-12-14T00:50:15.219732+00:00",
   "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-13T08:33:08.951443+00:00",
+  "actualizado": "2026-12-14T00:48:59.346528+00:00",
   "actualizacion_hoy": true,
-  "noticias": 431,
-  "con_imagen": 431,
+  "noticias": 430,
+  "con_imagen": 430,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 431,
+  "paginas": 430,
   "enlaces": {
-    "total": 431,
-    "fallidos": 24,
+    "total": 430,
+    "fallidos": 18,
     "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/10-best-crunchyroll-anime-of-the-last-10-years-ranked-n-ad01f12a005.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/10-moving-josei-anime-you-need-on-your-watchlist-n-b2fbe3793a8.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/2027-crayon-shin-chan-film-s-teaser-reveals-title-magical-n-a5d3cadeb26.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/3-biggest-shonen-anime-you-can-t-miss-in-winter-2027-n-332bca8ee38.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/6-best-shojo-anime-on-crunchyroll-better-than-sailor-moon-n-67443bd5ad5.html: HTTP 404"
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-longest-battle-shonen-anime-with-zero-bad-arcs-ranked-n-9612c161859.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-masterpiece-anime-like-jujutsu-kaisen-but-better-n-c26db162429.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-masterpiece-mecha-anime-like-gundam-with-better-robot-ba-n-d5c7518064a.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-new-isekai-anime-coming-in-winter-2027-n-ba4390c2a2a.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/an-lisis-70s-style-robot-anime-geppy-x-n-c0de6a5d603.html: HTTP 404"
     ]
   },
   "reparaciones": [
@@ -27,7 +27,7 @@
   ],
   "fallos_reparacion": [],
   "errores": [
-    "24 de 431 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/10-best-crunchyroll-anime-of-the-last-10-years-ranked-n-ad01f12a005.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/10-moving-josei-anime-you-need-on-your-watchlist-n-b2fbe3793a8.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/2027-crayon-shin-chan-film-s-teaser-reveals-title-magical-n-a5d3cadeb26.html: HTTP 404']"
+    "18 de 430 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/5-longest-battle-shonen-anime-with-zero-bad-arcs-ranked-n-9612c161859.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-masterpiece-anime-like-jujutsu-kaisen-but-better-n-c26db162429.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-masterpiece-mecha-anime-like-gundam-with-better-robot-ba-n-d5c7518064a.html: HTTP 404']"
   ],
   "avisos": []
 }
