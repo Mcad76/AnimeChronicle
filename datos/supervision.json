@@ -1,23 +1,33 @@
 {
-  "revisado": "2026-12-14T15:35:01.599053+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-15T12:39:21.704280+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-14T00:48:59.346528+00:00",
+  "actualizado": "2026-12-15T12:38:02.156748+00:00",
   "actualizacion_hoy": true,
-  "noticias": 430,
-  "con_imagen": 430,
+  "noticias": 431,
+  "con_imagen": 431,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 430,
+  "paginas": 431,
   "enlaces": {
-    "total": 430,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 431,
+    "fallidos": 59,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-estampas-de-masha-y-el-oso-estilo-anime-para-pegar-en-tu-n-667067eb47b.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-strongest-anime-mentors-who-deserve-their-own-spinoff-ra-n-f250ec00c49.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/6-strongest-royal-families-in-shonen-anime-ranked-n-162136f21f6.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-new-isekai-anime-coming-in-winter-2027-n-64f7d6fbf2a.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/asaka-interpretar-el-ending-de-isshiki-san-wants-to-know-a-n-9049526b849.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "59 de 431 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/5-estampas-de-masha-y-el-oso-estilo-anime-para-pegar-en-tu-n-667067eb47b.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-strongest-anime-mentors-who-deserve-their-own-spinoff-ra-n-f250ec00c49.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/6-strongest-royal-families-in-shonen-anime-ranked-n-162136f21f6.html: HTTP 404']"
+  ],
   "avisos": []
 }
