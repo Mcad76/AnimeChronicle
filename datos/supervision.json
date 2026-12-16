@@ -1,25 +1,25 @@
 {
-  "revisado": "2026-12-15T12:39:21.704280+00:00",
+  "revisado": "2026-12-16T06:32:42.518754+00:00",
   "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-15T12:38:02.156748+00:00",
+  "actualizado": "2026-12-16T06:31:15.678601+00:00",
   "actualizacion_hoy": true,
-  "noticias": 431,
-  "con_imagen": 431,
+  "noticias": 432,
+  "con_imagen": 432,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 431,
+  "paginas": 432,
   "enlaces": {
-    "total": 431,
-    "fallidos": 59,
+    "total": 432,
+    "fallidos": 21,
     "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/5-estampas-de-masha-y-el-oso-estilo-anime-para-pegar-en-tu-n-667067eb47b.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/5-strongest-anime-mentors-who-deserve-their-own-spinoff-ra-n-f250ec00c49.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/6-strongest-royal-families-in-shonen-anime-ranked-n-162136f21f6.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/7-new-isekai-anime-coming-in-winter-2027-n-64f7d6fbf2a.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/asaka-interpretar-el-ending-de-isshiki-san-wants-to-know-a-n-9049526b849.html: HTTP 404"
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-best-new-romance-anime-releasing-in-winter-2027-n-d430475fe53.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/crow-hill-don-t-be-shy-bl-manga-gets-live-action-series-in-n-2e9387bddde.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-confirma-los-animes-que-llegan-a-su-plataforma-n-ea90514027e.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-recibir-13-animes-con-doblaje-al-espa-ol-latin-n-dd2086c1857.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/demon-slayer-kimetsu-no-yaiba-regresa-con-un-nuevo-videoju-n-b5bae7e4c78.html: HTTP 404"
     ]
   },
   "reparaciones": [
@@ -27,7 +27,7 @@
   ],
   "fallos_reparacion": [],
   "errores": [
-    "59 de 431 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/5-estampas-de-masha-y-el-oso-estilo-anime-para-pegar-en-tu-n-667067eb47b.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-strongest-anime-mentors-who-deserve-their-own-spinoff-ra-n-f250ec00c49.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/6-strongest-royal-families-in-shonen-anime-ranked-n-162136f21f6.html: HTTP 404']"
+    "21 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/7-best-new-romance-anime-releasing-in-winter-2027-n-d430475fe53.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/crow-hill-don-t-be-shy-bl-manga-gets-live-action-series-in-n-2e9387bddde.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-confirma-los-animes-que-llegan-a-su-plataforma-n-ea90514027e.html: HTTP 404']"
   ],
   "avisos": []
 }
