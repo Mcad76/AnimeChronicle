@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-17T05:44:37.502888+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-17T12:54:11.797465+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-17T05:43:18.710803+00:00",
+  "actualizado": "2026-12-17T07:57:04.010885+00:00",
   "actualizacion_hoy": true,
   "noticias": 432,
   "con_imagen": 432,
@@ -13,21 +13,11 @@
   "paginas": 432,
   "enlaces": {
     "total": 432,
-    "fallidos": 16,
-    "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/3-biggest-shonen-jump-anime-ending-in-2027-that-we-re-not-n-52ca9d535c8.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/chama-launches-new-manga-based-on-shinkoshoto-s-light-nove-n-419fbf8dd9c.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/gal-guardians-servants-of-the-dark-game-gets-switch-2-vers-n-e834f1a3ac4.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/hoy-en-crunchyroll-uno-de-los-animes-shonen-m-s-oscuros-de-n-18301b89d5c.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/k-manga-adds-aging-villainess-seeks-precious-grandchild-ma-n-7941e14a90a.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "16 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/3-biggest-shonen-jump-anime-ending-in-2027-that-we-re-not-n-52ca9d535c8.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/chama-launches-new-manga-based-on-shinkoshoto-s-light-nove-n-419fbf8dd9c.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/gal-guardians-servants-of-the-dark-game-gets-switch-2-vers-n-e834f1a3ac4.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
