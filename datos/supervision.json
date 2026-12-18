@@ -1,23 +1,33 @@
 {
-  "revisado": "2026-12-17T22:46:14.430047+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-18T02:15:33.001308+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-17T14:50:45.534915+00:00",
+  "actualizado": "2026-12-18T02:14:17.875099+00:00",
   "actualizacion_hoy": true,
-  "noticias": 431,
-  "con_imagen": 431,
+  "noticias": 432,
+  "con_imagen": 432,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 431,
+  "paginas": 432,
   "enlaces": {
-    "total": 431,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 432,
+    "fallidos": 21,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/6-anime-with-better-power-systems-than-one-piece-n-ef7878c550a.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-anuncia-adaptaci-n-live-action-con-directo-n-24b007c1aca.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-anuncia-adaptaci-n-live-action-con-directo-n-bf6d02871db.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-tendr-un-live-action-de-j-a-bayona-qu-se-s-n-1ab81fb0ab1.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/cherry-and-virgin-revela-fecha-de-estreno-en-nuevo-tr-iler-n-53dc9782172.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "21 de 432 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/6-anime-with-better-power-systems-than-one-piece-n-ef7878c550a.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-anuncia-adaptaci-n-live-action-con-directo-n-24b007c1aca.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-anuncia-adaptaci-n-live-action-con-directo-n-bf6d02871db.html: HTTP 404']"
+  ],
   "avisos": []
 }
