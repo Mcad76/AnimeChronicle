@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-19T00:29:25.358438+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-19T06:08:19.445274+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "AnimeChronicle",
   "actualizado": "2026-12-19T00:28:08.127228+00:00",
@@ -13,21 +13,11 @@
   "paginas": 434,
   "enlaces": {
     "total": 434,
-    "fallidos": 13,
-    "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/5-isekai-anime-coming-in-2027-you-won-t-want-to-miss-n-769af77ac41.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-tendr-pel-cula-live-action-con-director-de-n-54b3460fa65.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-tendr-un-live-action-de-la-mano-de-warner-n-cf10883efeb.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-prepara-un-enero-cargado-de-anime-con-sekiro-m-n-11dfce82435.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-prepara-un-enero-cargado-de-anime-con-sekiro-m-n-ea62edb6d56.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "13 de 434 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/5-isekai-anime-coming-in-2027-you-won-t-want-to-miss-n-769af77ac41.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-tendr-pel-cula-live-action-con-director-de-n-54b3460fa65.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/attack-on-titan-tendr-un-live-action-de-la-mano-de-warner-n-cf10883efeb.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
