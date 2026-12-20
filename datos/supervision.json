@@ -1,23 +1,33 @@
 {
-  "revisado": "2026-12-19T23:51:19.417067+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-20T04:53:02.925999+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-19T16:20:13.063816+00:00",
+  "actualizado": "2026-12-20T04:51:27.961219+00:00",
   "actualizacion_hoy": true,
-  "noticias": 432,
-  "con_imagen": 432,
+  "noticias": 434,
+  "con_imagen": 434,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 432,
+  "paginas": 434,
   "enlaces": {
-    "total": 432,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 434,
+    "fallidos": 13,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/black-clover-temporada-2-fecha-horario-y-d-nde-ver-el-epis-n-2541062d0e4.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/chainsaw-man-shikaku-hen-unveils-supporting-cast-third-tea-n-0a987ad4e79.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-anuncia-40-animes-y-alguno-merece-tu-atenci-n-n-3503b93ee61.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/dan-da-dan-season-3-arrives-in-july-2027-announces-zuma-ar-n-092fbb5b376.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/el-anime-attack-on-titan-tendr-pel-cula-live-action-un-acl-n-fd727cfcf2e.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "13 de 434 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/black-clover-temporada-2-fecha-horario-y-d-nde-ver-el-epis-n-2541062d0e4.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/chainsaw-man-shikaku-hen-unveils-supporting-cast-third-tea-n-0a987ad4e79.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-anuncia-40-animes-y-alguno-merece-tu-atenci-n-n-3503b93ee61.html: HTTP 404']"
+  ],
   "avisos": []
 }
