@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-20T23:28:30.831726+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-21T05:28:02.320912+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-20T18:10:08.747451+00:00",
+  "actualizado": "2026-12-21T05:26:41.303890+00:00",
   "actualizacion_hoy": true,
   "noticias": 436,
   "con_imagen": 436,
@@ -13,11 +13,21 @@
   "paginas": 436,
   "enlaces": {
     "total": 436,
-    "fallidos": 0,
-    "ejemplos": []
+    "fallidos": 23,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/10-lost-toonami-anime-you-can-t-watch-legally-anymore-n-2e6fc362edc.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/14-a-os-despu-s-se-confirma-la-fecha-de-estreno-de-un-impo-n-8bb71f5dc63.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-most-unwatchable-mecha-anime-of-all-time-ranked-n-ad5bb9c5d63.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-anuncia-sus-estrenos-de-anime-para-enero-de-20-n-f79123039f3.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/dan-da-dan-confirma-temporada-3-para-julio-de-2027-y-una-p-n-ac00172f029.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "23 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/10-lost-toonami-anime-you-can-t-watch-legally-anymore-n-2e6fc362edc.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/14-a-os-despu-s-se-confirma-la-fecha-de-estreno-de-un-impo-n-8bb71f5dc63.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/7-most-unwatchable-mecha-anime-of-all-time-ranked-n-ad5bb9c5d63.html: HTTP 404']"
+  ],
   "avisos": []
 }
