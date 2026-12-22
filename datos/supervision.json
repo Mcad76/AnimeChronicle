@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-22T03:55:12.440272+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-22T11:27:50.474669+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-22T03:53:30.498647+00:00",
+  "actualizado": "2026-12-22T08:17:21.093479+00:00",
   "actualizacion_hoy": true,
   "noticias": 436,
   "con_imagen": 436,
@@ -13,21 +13,11 @@
   "paginas": 436,
   "enlaces": {
     "total": 436,
-    "fallidos": 27,
-    "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/adapta-el-arco-de-zuma-la-franquicia-anime-dan-da-dan-conf-n-16cdc7e62f0.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/adapta-el-arco-de-zuma-la-franquicia-anime-dan-da-dan-conf-n-678bd437452.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/animes-m-s-esperados-de-2027-fechas-de-estreno-y-d-nde-ver-n-7d8cc8df4b8.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/animes-m-s-esperados-de-2027-fechas-de-estreno-y-d-nde-ver-n-b4d38dd5ac6.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/anunciado-el-anime-de-houkago-no-idol-ni-wa-himitsu-ga-aru-n-f6b1c4cd848.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "27 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/adapta-el-arco-de-zuma-la-franquicia-anime-dan-da-dan-conf-n-16cdc7e62f0.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/adapta-el-arco-de-zuma-la-franquicia-anime-dan-da-dan-conf-n-678bd437452.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/animes-m-s-esperados-de-2027-fechas-de-estreno-y-d-nde-ver-n-7d8cc8df4b8.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
