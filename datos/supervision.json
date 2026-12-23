@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-22T19:14:55.503136+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-23T00:27:55.455418+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-22T16:23:31.013140+00:00",
+  "actualizado": "2026-12-23T00:26:20.957977+00:00",
   "actualizacion_hoy": true,
   "noticias": 436,
   "con_imagen": 436,
@@ -13,11 +13,21 @@
   "paginas": 436,
   "enlaces": {
     "total": 436,
-    "fallidos": 0,
-    "ejemplos": []
+    "fallidos": 22,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/aikatsu-stars-10th-anniversary-film-casts-anna-nagase-n-9a6c731502a.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/aoharu-once-more-light-anime-s-2nd-teaser-promo-video-reve-n-2f59dedba46.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/demon-slayer-kimetsu-no-yaiba-reaparecer-en-2027-con-notic-n-1e7c15173bf.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/el-webcomic-not-your-typical-reincarnation-story-tendr-ani-n-991dda35f87.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/el-webcomic-not-your-typical-reincarnation-story-tendr-ani-n-b5a17641fd6.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "22 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/aikatsu-stars-10th-anniversary-film-casts-anna-nagase-n-9a6c731502a.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/aoharu-once-more-light-anime-s-2nd-teaser-promo-video-reve-n-2f59dedba46.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/demon-slayer-kimetsu-no-yaiba-reaparecer-en-2027-con-notic-n-1e7c15173bf.html: HTTP 404']"
+  ],
   "avisos": []
 }
