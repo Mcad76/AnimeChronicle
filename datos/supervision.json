@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-23T21:18:10.642677+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-24T02:34:00.233549+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-23T16:10:39.757416+00:00",
+  "actualizado": "2026-12-24T02:32:35.659138+00:00",
   "actualizacion_hoy": true,
   "noticias": 435,
   "con_imagen": 435,
@@ -13,11 +13,21 @@
   "paginas": 435,
   "enlaces": {
     "total": 435,
-    "fallidos": 0,
-    "ejemplos": []
+    "fallidos": 27,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/13z-the-zodiac-trials-roguelike-de-acci-n-estilo-anime-lle-n-99adbbe29d2.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-greatest-ongoing-mecha-manga-everyone-should-read-in-202-n-6512cdf46c0.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/a-returner-s-magic-should-be-special-anime-gets-3rd-season-n-43a88638eec.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/animes-de-comedia-para-re-rte-en-vacaciones-10-opciones-co-n-8005572e8bf.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/anything-but-ghosts-el-director-de-obsession-presenta-su-n-n-0969db4c1de.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "27 de 435 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/13z-the-zodiac-trials-roguelike-de-acci-n-estilo-anime-lle-n-99adbbe29d2.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-greatest-ongoing-mecha-manga-everyone-should-read-in-202-n-6512cdf46c0.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/a-returner-s-magic-should-be-special-anime-gets-3rd-season-n-43a88638eec.html: HTTP 404']"
+  ],
   "avisos": []
 }
