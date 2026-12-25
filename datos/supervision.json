@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-24T22:47:59.247329+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-25T03:03:19.877695+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-24T16:57:20.117209+00:00",
+  "actualizado": "2026-12-25T03:02:05.453824+00:00",
   "actualizacion_hoy": true,
   "noticias": 436,
   "con_imagen": 436,
@@ -13,11 +13,21 @@
   "paginas": 436,
   "enlaces": {
     "total": 436,
-    "fallidos": 0,
-    "ejemplos": []
+    "fallidos": 9,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/40-a-os-despu-s-el-final-de-la-pel-cula-anime-de-super-mar-n-b67c4d8e484.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-cartoon-network-anime-series-that-are-10-10-masterpieces-n-e4b77ba1be8.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/6-legendary-cartoon-network-sci-fi-anime-that-are-now-mast-n-91a0d331bd0.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/dark-shonen-jump-anime-confirms-season-2-return-with-first-n-198852bb4d0.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/frieren-star-ichinose-kana-leads-otaku-vampire-s-love-bite-n-8a594cfeb0a.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "9 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/40-a-os-despu-s-el-final-de-la-pel-cula-anime-de-super-mar-n-b67c4d8e484.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-cartoon-network-anime-series-that-are-10-10-masterpieces-n-e4b77ba1be8.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/6-legendary-cartoon-network-sci-fi-anime-that-are-now-mast-n-91a0d331bd0.html: HTTP 404']"
+  ],
   "avisos": []
 }
