@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-26T02:58:02.653421+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-26T09:48:58.655061+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-26T02:56:48.118866+00:00",
+  "actualizado": "2026-12-26T08:09:14.230305+00:00",
   "actualizacion_hoy": true,
   "noticias": 436,
   "con_imagen": 436,
@@ -13,21 +13,11 @@
   "paginas": 436,
   "enlaces": {
     "total": 436,
-    "fallidos": 15,
-    "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/10-mecha-anime-worth-knowing-ranked-by-importance-n-30e4d2bda69.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/40-best-isekai-anime-of-all-time-ranked-n-73ff6fea0e6.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/5-cartoon-network-anime-series-that-are-10-10-masterpieces-n-7094da49f10.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/a-certain-scientific-railgun-season-4-s-new-teaser-announc-n-6d30ccdee06.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/anime-shojo-los-25-mejores-para-ver-ranking-2026-n-f3807a4f26e.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "15 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/10-mecha-anime-worth-knowing-ranked-by-importance-n-30e4d2bda69.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/40-best-isekai-anime-of-all-time-ranked-n-73ff6fea0e6.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-cartoon-network-anime-series-that-are-10-10-masterpieces-n-7094da49f10.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
