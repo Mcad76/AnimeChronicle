@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-26T20:49:54.054987+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-27T00:41:36.677748+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-26T15:26:52.132079+00:00",
+  "actualizado": "2026-12-27T00:40:18.330198+00:00",
   "actualizacion_hoy": true,
   "noticias": 436,
   "con_imagen": 436,
@@ -13,11 +13,21 @@
   "paginas": 436,
   "enlaces": {
     "total": 436,
-    "fallidos": 0,
-    "ejemplos": []
+    "fallidos": 12,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/10-untouchable-80s-anime-that-nobody-remembers-n-381a3d493b3.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-best-battle-shonen-anime-that-make-jujutsu-kaisen-feel-s-n-ba38767fba4.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/8-animes-de-fantasia-para-quem-est-cansado-de-isekais-gen-n-f1f5d2d233e.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/animes-de-acci-n-para-maratonear-el-fin-de-semana-10-con-p-n-50b8926faae.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/black-clover-anime-gets-final-season-n-e7195246e88.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "12 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/10-untouchable-80s-anime-that-nobody-remembers-n-381a3d493b3.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/5-best-battle-shonen-anime-that-make-jujutsu-kaisen-feel-s-n-ba38767fba4.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/8-animes-de-fantasia-para-quem-est-cansado-de-isekais-gen-n-f1f5d2d233e.html: HTTP 404']"
+  ],
   "avisos": []
 }
