@@ -1,23 +1,33 @@
 {
-  "revisado": "2026-12-27T23:47:02.446143+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-28T06:12:30.124332+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-27T17:13:29.004876+00:00",
+  "actualizado": "2026-12-28T06:11:13.856787+00:00",
   "actualizacion_hoy": true,
-  "noticias": 435,
-  "con_imagen": 435,
+  "noticias": 436,
+  "con_imagen": 436,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 435,
+  "paginas": 436,
   "enlaces": {
-    "total": 435,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 436,
+    "fallidos": 18,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-action-anime-with-better-fights-than-solo-leveling-n-7dd292ca5c4.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-animes-de-comedia-para-ver-en-crunchyroll-n-7eb9ba61f43.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/an-lisis-70s-style-robot-anime-geppy-x-n-c0de6a5d603.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/black-clover-confirma-su-temporada-final-tras-el-cierre-de-n-ffeb24c007f.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/charisma-tv-anime-streams-main-promotional-video-n-1b68f06723e.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "18 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/7-action-anime-with-better-fights-than-solo-leveling-n-7dd292ca5c4.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/7-animes-de-comedia-para-ver-en-crunchyroll-n-7eb9ba61f43.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/an-lisis-70s-style-robot-anime-geppy-x-n-c0de6a5d603.html: HTTP 404']"
+  ],
   "avisos": []
 }
