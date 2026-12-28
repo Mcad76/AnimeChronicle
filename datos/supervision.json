@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-28T06:12:30.124332+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-28T17:41:54.871795+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "AnimeChronicle",
   "actualizado": "2026-12-28T06:11:13.856787+00:00",
@@ -13,21 +13,11 @@
   "paginas": 436,
   "enlaces": {
     "total": 436,
-    "fallidos": 18,
-    "ejemplos": [
-      "https://mcad76.github.io/AnimeChronicle/noticias/7-action-anime-with-better-fights-than-solo-leveling-n-7dd292ca5c4.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/7-animes-de-comedia-para-ver-en-crunchyroll-n-7eb9ba61f43.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/an-lisis-70s-style-robot-anime-geppy-x-n-c0de6a5d603.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/black-clover-confirma-su-temporada-final-tras-el-cierre-de-n-ffeb24c007f.html: HTTP 404",
-      "https://mcad76.github.io/AnimeChronicle/noticias/charisma-tv-anime-streams-main-promotional-video-n-1b68f06723e.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "18 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/7-action-anime-with-better-fights-than-solo-leveling-n-7dd292ca5c4.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/7-animes-de-comedia-para-ver-en-crunchyroll-n-7eb9ba61f43.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/an-lisis-70s-style-robot-anime-geppy-x-n-c0de6a5d603.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
