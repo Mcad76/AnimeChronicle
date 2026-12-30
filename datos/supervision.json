@@ -1,23 +1,33 @@
 {
-  "revisado": "2026-12-29T23:30:23.212503+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-30T06:10:06.975701+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-29T19:27:59.622895+00:00",
+  "actualizado": "2026-12-30T06:08:50.759044+00:00",
   "actualizacion_hoy": true,
-  "noticias": 435,
-  "con_imagen": 435,
+  "noticias": 437,
+  "con_imagen": 437,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 435,
+  "paginas": 437,
   "enlaces": {
-    "total": 435,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 437,
+    "fallidos": 23,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-videojuegos-de-terror-5-cl-sicos-para-asustarte-en-hallo-n-4676a659dba.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-anime-series-that-are-still-10-10-decades-later-n-92bca703553.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/animes-de-terror-para-ver-de-noche-sin-dormir-con-la-luz-p-n-2662dda50eb.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/before-you-go-extinct-manga-duo-launch-new-manga-n-d3cfde0ab6b.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/c-mo-entrar-al-universo-gundam-sin-haber-visto-anime-de-me-n-98d1833d9ef.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "23 de 437 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/5-videojuegos-de-terror-5-cl-sicos-para-asustarte-en-hallo-n-4676a659dba.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/7-anime-series-that-are-still-10-10-decades-later-n-92bca703553.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/animes-de-terror-para-ver-de-noche-sin-dormir-con-la-luz-p-n-2662dda50eb.html: HTTP 404']"
+  ],
   "avisos": []
 }
