@@ -1,9 +1,9 @@
 {
-  "revisado": "2026-12-30T21:17:49.038085+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-31T02:37:22.807046+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-30T16:43:25.200664+00:00",
+  "actualizado": "2026-12-31T02:35:57.326074+00:00",
   "actualizacion_hoy": true,
   "noticias": 435,
   "con_imagen": 435,
@@ -13,11 +13,21 @@
   "paginas": 435,
   "enlaces": {
     "total": 435,
-    "fallidos": 0,
-    "ejemplos": []
+    "fallidos": 10,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/6-best-isekai-anime-featuring-giant-robots-and-mecha-n-98b692b5db1.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/7-best-shonen-anime-that-dominated-2026-n-93f7e8da82f.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-estrena-un-isekai-sobre-un-protagonista-que-ti-n-1610fcde097.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/duel-masters-gt-manga-launches-4th-part-girls-of-traversal-n-01f3ebd1f5b.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/hoy-en-netflix-la-pel-cula-de-el-se-or-de-los-anillos-que-n-aecf40093b0.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "10 de 435 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/6-best-isekai-anime-featuring-giant-robots-and-mecha-n-98b692b5db1.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/7-best-shonen-anime-that-dominated-2026-n-93f7e8da82f.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/crunchyroll-estrena-un-isekai-sobre-un-protagonista-que-ti-n-1610fcde097.html: HTTP 404']"
+  ],
   "avisos": []
 }
