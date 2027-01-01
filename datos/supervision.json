@@ -1,23 +1,33 @@
 {
-  "revisado": "2026-12-31T18:40:13.444753+00:00",
-  "resultado": "ok",
+  "revisado": "2027-01-01T00:26:37.956218+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2026-12-31T11:48:07.746078+00:00",
+  "actualizado": "2027-01-01T00:25:03.779820+00:00",
   "actualizacion_hoy": true,
-  "noticias": 435,
-  "con_imagen": 435,
+  "noticias": 436,
+  "con_imagen": 436,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 435,
+  "paginas": 436,
   "enlaces": {
-    "total": 435,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 436,
+    "fallidos": 12,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/11-animes-imprescindibles-de-2026-que-merece-la-pena-descu-n-fba1e5bed73.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/an-lisis-phantom-blade-zero-n-ce0c9249a33.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/demon-slayer-author-gotouge-recommends-new-shonen-manga-se-n-8ed624be75b.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/entrevista-staff-de-the-laid-off-cheat-granting-mage-enjoy-n-f8fdb247424.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/live-action-city-hunter-2-film-to-stream-on-netflix-on-apr-n-68a9969b5c7.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "12 de 436 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/11-animes-imprescindibles-de-2026-que-merece-la-pena-descu-n-fba1e5bed73.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/an-lisis-phantom-blade-zero-n-ce0c9249a33.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/demon-slayer-author-gotouge-recommends-new-shonen-manga-se-n-8ed624be75b.html: HTTP 404']"
+  ],
   "avisos": []
 }
