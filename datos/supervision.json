@@ -1,23 +1,33 @@
 {
-  "revisado": "2027-01-01T22:41:37.458709+00:00",
-  "resultado": "ok",
+  "revisado": "2027-01-02T03:26:05.633362+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "AnimeChronicle",
-  "actualizado": "2027-01-01T17:51:07.951604+00:00",
+  "actualizado": "2027-01-02T03:24:29.150960+00:00",
   "actualizacion_hoy": true,
-  "noticias": 436,
-  "con_imagen": 436,
+  "noticias": 435,
+  "con_imagen": 435,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
   "logos_google": 0,
-  "paginas": 436,
+  "paginas": 435,
   "enlaces": {
-    "total": 436,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 435,
+    "fallidos": 5,
+    "ejemplos": [
+      "https://mcad76.github.io/AnimeChronicle/noticias/5-best-shonen-anime-movies-of-the-last-10-years-ranked-n-faef867f9d8.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/madds-buckley-del-fandom-del-anime-a-un-fen-meno-musical-g-n-5de596d6b1b.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/north-american-anime-manga-releases-for-january-n-bcb3aaaa879.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/q1-2027-anime-manga-licenses-n-dc923e7e33b.html: HTTP 404",
+      "https://mcad76.github.io/AnimeChronicle/noticias/winter-2027-simulcast-list-n-6ee97b8cc93.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "5 de 435 enlaces fallan: ['https://mcad76.github.io/AnimeChronicle/noticias/5-best-shonen-anime-movies-of-the-last-10-years-ranked-n-faef867f9d8.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/madds-buckley-del-fandom-del-anime-a-un-fen-meno-musical-g-n-5de596d6b1b.html: HTTP 404', 'https://mcad76.github.io/AnimeChronicle/noticias/north-american-anime-manga-releases-for-january-n-bcb3aaaa879.html: HTTP 404']"
+  ],
   "avisos": []
 }
